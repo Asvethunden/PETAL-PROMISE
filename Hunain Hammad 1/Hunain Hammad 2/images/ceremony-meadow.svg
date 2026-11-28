@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" width="280" height="180" role="img" aria-label="Petal-strewn outdoor meadow ceremony">
+  <rect width="280" height="180" rx="14" fill="#EEF1EA"/>
+  <path d="M0 116 Q140 94 280 116 V180 H0 Z" fill="#A3AC96" opacity="0.35"/>
+  <circle cx="220" cy="48" r="24" fill="#F3D7DF"/>
+  <g fill="#D49AA8">
+    <ellipse cx="104" cy="144" rx="7" ry="4" transform="rotate(-15 104 144)"/>
+    <ellipse cx="132" cy="134" rx="7" ry="4" transform="rotate(20 132 134)"/>
+    <ellipse cx="158" cy="146" rx="7" ry="4" transform="rotate(-10 158 146)"/>
+    <ellipse cx="178" cy="132" rx="7" ry="4" transform="rotate(25 178 132)"/>
+  </g>
+  <rect x="74" y="84" width="38" height="30" rx="4" fill="#FFF9F5" stroke="#554A45" stroke-width="1.6"/>
+  <rect x="168" y="84" width="38" height="30" rx="4" fill="#FFF9F5" stroke="#554A45" stroke-width="1.6"/>
+  <circle cx="140" cy="88" r="18" fill="#F3D7DF" stroke="#D49AA8" stroke-width="1.8"/>
+</svg>
