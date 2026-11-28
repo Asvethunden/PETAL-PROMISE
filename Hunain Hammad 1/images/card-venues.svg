@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 96" width="120" height="96" role="img" aria-label="Garden pavilion venue illustration">
+  <path d="M18 40 L60 16 L102 40 Z" fill="#F3D7DF" stroke="#554A45" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="28" y="40" width="8" height="40" fill="#FFF9F5" stroke="#554A45" stroke-width="1.8"/>
+  <rect x="84" y="40" width="8" height="40" fill="#FFF9F5" stroke="#554A45" stroke-width="1.8"/>
+  <path d="M44 80 V54 C44 46, 76 46, 76 54 V80 Z" fill="#EEF1EA" stroke="#A3AC96" stroke-width="1.8"/>
+  <line x1="16" y1="80" x2="104" y2="80" stroke="#554A45" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="24" cy="40" r="6" fill="#D49AA8"/>
+  <circle cx="96" cy="40" r="6" fill="#D49AA8"/>
+</svg>

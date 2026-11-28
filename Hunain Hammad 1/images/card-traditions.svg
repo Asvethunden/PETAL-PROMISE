@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 96" width="120" height="96" role="img" aria-label="Ceremony traditions lantern illustration">
+  <path d="M22 82 V40 C22 20, 40 12, 60 12 C80 12, 98 20, 98 40 V82" fill="#FAF0F3" stroke="#D49AA8" stroke-width="2"/>
+  <rect x="46" y="34" width="28" height="34" rx="6" fill="#FFF9F5" stroke="#554A45" stroke-width="2"/>
+  <path d="M60 44 C64 49, 64 55, 60 59 C56 55, 56 49, 60 44 Z" fill="#D49AA8"/>
+  <ellipse cx="32" cy="24" rx="8" ry="4" transform="rotate(-30 32 24)" fill="#A3AC96"/>
+  <ellipse cx="88" cy="24" rx="8" ry="4" transform="rotate(30 88 24)" fill="#A3AC96"/>
+  <circle cx="60" cy="14" r="6" fill="#F3D7DF" stroke="#D49AA8" stroke-width="1.5"/>
+</svg>
