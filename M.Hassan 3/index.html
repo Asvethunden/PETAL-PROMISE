@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Venue &amp; Service Selection — Petal &amp; Promise (M.Hassan 3)</title>
+  <meta name="description" content="Select your wedding venue and services, load prior service selections, validate choices, and save your combined plan under selection in the Petal &amp; Promise wedding planner.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="selection">
+  <a class="skip-link" href="#main-content">Skip to Venue and Service Selection</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="images/floral-crest.svg" alt="Petal and Promise floral emblem" width="48" height="48">
+        <span class="brand-text">
+          <span class="brand-title">Petal &amp; Promise</span>
+          <span class="brand-subtitle">M.Hassan 3 &middot; Venue &amp; Service Selection</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        Menu
+      </button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Wedding Planner Navigation">
+        <a class="nav-link nav-link--dashboard" href="../index.html">Planner Dashboard</a>
+        <a class="nav-link" href="../M.Hassan%201/index.html">M.Hassan 1: Venues</a>
+        <a class="nav-link" href="../M.Hassan%202/index.html">M.Hassan 2: Services</a>
+        <a class="nav-link" href="index.html" aria-current="page">Venue &amp; Service Selection</a>
+        <a class="nav-link" href="pages/summary.html">Selection Summary</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" aria-labelledby="page-heading">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">Module 03 &middot; Combined Venue &amp; Service Selection</p>
+        <h1 id="page-heading">Finalize Your Venue &amp; Services</h1>
+        <p class="hero-lead">
+          Choose one of our three curated venues and any combination of the five wedding services. Prior selections from <code>services</code> are read automatically, validated, and saved under <code>selection</code> in same-origin <code>localStorage</code>.
+        </p>
+      </div>
+      <aside class="hero-badge-card" aria-label="Illustrative data notice">
+        <img src="images/floral-crest.svg" alt="Floral rose and sage wreath crest" width="68" height="68">
+        <p><strong>Illustrative Data Only</strong><br>Sample venue capacities, service estimates in PKR, and demo planning notes.</p>
+      </aside>
+    </div>
+  </section>
+
+  <div class="container divider-wrap">
+    <img class="floral-divider" src="images/floral-divider.svg" alt="" aria-hidden="true" width="400" height="48">
+  </div>
+
+  <main id="main-content" class="container">
+    <div class="workspace-grid">
+      <!-- Selection Details & Actions Sidebar -->
+      <aside class="panel" aria-labelledby="plan-details-heading">
+        <h2 id="plan-details-heading">Celebration Details</h2>
+        <p class="panel-note">
+          Review prior service selections, add event details, and save your validated venue and services to JSON <code>localStorage["selection"]</code>.
+        </p>
+
+        <div id="prior-context-box" class="prior-box" aria-live="polite">
+          <h3>Prior Selections Detected</h3>
+          <p id="prior-services-text">Checking same-origin <code>localStorage["services"]</code>&hellip;</p>
+          <p id="prior-venue-text"></p>
+          <button type="button" class="btn btn-secondary" id="load-prior-services-btn">Load Prior Services</button>
+        </div>
+
+        <form id="selection-form" novalidate>
+          <div class="form-group">
+            <label for="guest-count">Expected Guest Count (Optional)</label>
+            <input
+              type="text"
+              inputmode="numeric"
+              id="guest-count"
+              name="guestCount"
+              class="form-control"
+              placeholder="e.g. 200"
+              aria-describedby="guest-hint guest-error"
+              autocomplete="off"
+            >
+            <p id="guest-hint" class="field-hint">Positive whole number (1 or more) within your chosen venue&rsquo;s capacity. Press Escape to clear.</p>
+            <p id="guest-error" class="error-message" role="alert" hidden></p>
+          </div>
+
+          <div class="form-group">
+            <label for="event-date">Wedding Event Date (Optional)</label>
+            <input
+              type="date"
+              id="event-date"
+              name="eventDate"
+              class="form-control"
+              aria-describedby="date-error"
+            >
+            <p id="date-error" class="error-message" role="alert" hidden></p>
+          </div>
+
+          <div class="form-group">
+            <label for="selection-notes">Venue &amp; Service Notes</label>
+            <textarea
+              id="selection-notes"
+              name="selectionNotes"
+              class="form-control"
+              rows="3"
+              placeholder="Floral mandap colors, seating layout, catering preferences..."
+            ></textarea>
+          </div>
+
+          <div class="btn-row">
+            <button type="submit" class="btn btn-primary" id="save-selection-btn">Validate &amp; Save Selection</button>
+            <button type="button" class="btn btn-secondary" id="reset-form-btn">Reset Choices</button>
+            <button type="button" class="btn btn-sage" id="clear-storage-btn">Clear Saved Data</button>
+          </div>
+
+          <div id="storage-status" class="status-banner" role="status" aria-live="polite" hidden></div>
+        </form>
+      </aside>
+
+      <!-- Venue & Services Selection Area -->
+      <div>
+        <section aria-labelledby="venues-heading">
+          <div class="section-header">
+            <div>
+              <h2 id="venues-heading">1. Select One Wedding Venue</h2>
+              <p id="venue-hint" class="field-hint">Choose 1 of the 3 sample venues (required).</p>
+            </div>
+            <p id="venue-status-pill" class="count-pill" aria-live="polite">No venue selected</p>
+          </div>
+
+          <p id="venue-error" class="error-message" role="alert" hidden></p>
+
+          <fieldset id="venue-fieldset" class="choice-fieldset" aria-describedby="venue-hint venue-error">
+            <legend class="sr-only">Wedding Venue Selection (choose one)</legend>
+            <div id="venue-list" class="cards-grid" role="list"></div>
+          </fieldset>
+        </section>
+
+        <section aria-labelledby="services-heading">
+          <div class="section-header">
+            <div>
+              <h2 id="services-heading">2. Select Wedding Services</h2>
+              <p id="services-hint" class="field-hint">Check at least 1 of the 5 sample services (required).</p>
+            </div>
+            <div class="section-actions">
+              <button type="button" class="btn btn-secondary" id="select-all-services-btn">Select All 5</button>
+              <p id="services-count-pill" class="count-pill" aria-live="polite">0 of 5 selected</p>
+            </div>
+          </div>
+
+          <p id="services-error" class="error-message" role="alert" hidden></p>
+
+          <fieldset id="services-fieldset" class="choice-fieldset" aria-describedby="services-hint services-error">
+            <legend class="sr-only">Wedding Services Selection (choose one or more)</legend>
+            <div id="service-list" class="cards-grid" role="list"></div>
+          </fieldset>
+        </section>
+
+        <!-- Combined Selection Summary -->
+        <aside id="selection-summary-panel" class="summary-panel" aria-labelledby="summary-heading">
+          <div class="summary-header">
+            <h2 id="summary-heading">Venue &amp; Service Selection Summary</h2>
+            <span id="summary-save-badge" class="count-pill" aria-live="polite">Not yet saved</span>
+          </div>
+
+          <div class="summary-grid">
+            <div class="summary-stat">
+              <span class="summary-stat-label">Selected Venue</span>
+              <span id="summary-venue-value" class="summary-stat-value">None selected</span>
+            </div>
+            <div class="summary-stat">
+              <span class="summary-stat-label">Selected Services</span>
+              <span id="summary-services-value" class="summary-stat-value">0 of 5 services</span>
+            </div>
+            <div class="summary-stat">
+              <span class="summary-stat-label">Illustrative Total</span>
+              <span id="summary-total-value" class="summary-stat-value">PKR 0</span>
+            </div>
+          </div>
+
+          <p id="summary-details-text" class="summary-details-text" aria-live="polite">
+            Choose one venue and at least one service, then click Validate &amp; Save Selection.
+          </p>
+
+          <div class="btn-row">
+            <a class="btn btn-secondary" href="pages/summary.html">View Detailed Summary</a>
+            <a class="btn btn-primary" id="dashboard-link" href="../index.html">Go to Planner Dashboard &rarr;</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Petal &amp; Promise &middot; M.Hassan 3 (Venue &amp; Service Selection) &middot; Illustrative planning data only.</p>
+      <div class="footer-links">
+        <a href="../index.html">Planner Dashboard</a>
+        <a href="../M.Hassan%201/index.html">M.Hassan 1 (Venues)</a>
+        <a href="../M.Hassan%202/index.html">M.Hassan 2 (Services)</a>
+        <a href="pages/summary.html">Selection Summary</a>
+        <a href="README.md">Page README</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

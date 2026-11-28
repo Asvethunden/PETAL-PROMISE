@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selection Summary — Petal &amp; Promise (M.Hassan 3)</title>
+  <meta name="description" content="Review your saved venue and service selection stored under selection in same-origin localStorage.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="summary">
+  <a class="skip-link" href="#main-content">Skip to Selection Summary</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <img class="brand-logo" src="../images/floral-crest.svg" alt="Petal and Promise floral emblem" width="48" height="48">
+        <span class="brand-text">
+          <span class="brand-title">Petal &amp; Promise</span>
+          <span class="brand-subtitle">M.Hassan 3 &middot; Selection Summary</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        Menu
+      </button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Wedding Planner Navigation">
+        <a class="nav-link nav-link--dashboard" href="../../index.html">Planner Dashboard</a>
+        <a class="nav-link" href="../../M.Hassan%201/index.html">M.Hassan 1: Venues</a>
+        <a class="nav-link" href="../../M.Hassan%202/index.html">M.Hassan 2: Services</a>
+        <a class="nav-link" href="../index.html">Venue &amp; Service Selection</a>
+        <a class="nav-link" href="summary.html" aria-current="page">Selection Summary</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" aria-labelledby="summary-page-heading">
+    <div class="container">
+      <p class="eyebrow">M.Hassan 3 Subpage &middot; Saved JSON State</p>
+      <h1 id="summary-page-heading">Saved Venue &amp; Service Selection</h1>
+      <p class="hero-lead">
+        This summary page reads your saved form fields and <code>selected</code> services array from <code>localStorage["selection"]</code> on the same HTTP origin while keeping sibling module keys untouched.
+      </p>
+    </div>
+  </section>
+
+  <main id="main-content" class="container subpage-main">
+    <section class="panel" aria-labelledby="saved-selection-heading">
+      <h2 id="saved-selection-heading">Saved Selection Snapshot</h2>
+      <div id="selection-summary-details" aria-live="polite"></div>
+
+      <div class="btn-row" style="margin-top: 1.4rem;">
+        <a class="btn btn-secondary" href="../index.html">&larr; Edit Venue &amp; Services</a>
+        <a class="btn btn-primary" href="../../index.html">Go to Planner Dashboard &rarr;</a>
+      </div>
+    </section>
+
+    <section class="panel" style="margin-top: 1.5rem;" aria-labelledby="sibling-context-heading">
+      <h2 id="sibling-context-heading">Read-Only Prior Module Context</h2>
+      <p class="panel-note">
+        Displayed read-only from existing shared keys (<code>services</code>, <code>petalPromise_mHassan1_venues</code>, and <code>wedding</code>) if present on this origin.
+      </p>
+      <div id="sibling-context-details"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Petal &amp; Promise &middot; M.Hassan 3 Subpage &middot; Illustrative data only.</p>
+      <div class="footer-links">
+        <a href="../../index.html">Planner Dashboard</a>
+        <a href="../../M.Hassan%201/index.html">M.Hassan 1 (Venues)</a>
+        <a href="../../M.Hassan%202/index.html">M.Hassan 2 (Services)</a>
+        <a href="../index.html">Venue &amp; Service Selection</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/app.js"></script>
+</body>
+</html>
