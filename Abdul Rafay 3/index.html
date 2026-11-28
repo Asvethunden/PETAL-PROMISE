@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Customization | Petal &amp; Promise</title>
+  <meta name="description" content="Customize your wedding event, guest count, decor style (Floral, Minimal, Traditional), and target date in the Petal &amp; Promise planner.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="customization">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-crest" src="images/floral-crest.svg" alt="Petal and Promise floral crest emblem" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-title">Petal &amp; Promise</span>
+          <span class="brand-subtitle">Event Customization Planner</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        Menu
+      </button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../Abdul%20Rafay%201/index.html">&larr; Events (1)</a></li>
+          <li><a class="nav-link" href="../Abdul%20Rafay%202/index.html">Packages (2)</a></li>
+          <li><a class="nav-link" href="index.html" aria-current="page">Customization</a></li>
+          <li><a class="nav-link" href="pages/dashboard.html">Dashboard</a></li>
+          <li><a class="nav-link nav-link-next" href="../Abdul%20Rafay%204/index.html">Next: Abdul Rafay 4 &rarr;</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Module 3 &middot; Event Customization</span>
+          <h1 id="hero-title">Customize Your Event &amp; Decor Style</h1>
+          <p class="hero-lead">
+            Tailor your celebration by choosing an event, positive integer guest count, decor style
+            (Floral, Minimal, or Traditional), and target date. Save your plan under <code>custom</code> and
+            review the combined summary on the Planning Dashboard.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#customization-form-section">Customize Event</a>
+            <a class="btn btn-sage" href="pages/dashboard.html">Open Planning Dashboard &rarr;</a>
+            <span class="status-pill" id="hero-custom-pill" aria-live="polite">No customization saved</span>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Saved planner context">
+          <img class="hero-crest" src="images/floral-crest.svg" alt="Petal and Promise ivory, blush, and sage wedding crest" width="92" height="92">
+          <p class="hero-note">
+            Customizations are saved in browser <code>localStorage</code> under the <code>custom</code> key
+            using illustrative data only.
+          </p>
+          <div class="context-banner" id="planner-context-banner" aria-live="polite">
+            Checking saved selections from Modules 1 &amp; 2&hellip;
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="decor-styles" aria-labelledby="decor-heading">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="decor-heading">Signature Decor Styles</h2>
+          <p>Compare Floral, Minimal, and Traditional aesthetics below, or click a style card to pre-select it in the form.</p>
+          <img class="floral-divider" src="images/floral-divider.svg" alt="" aria-hidden="true" width="360" height="36">
+        </div>
+
+        <div class="cards-grid">
+          <article class="decor-card" data-decor-card="Floral">
+            <div class="decor-card-top">
+              <img class="decor-card-icon" src="images/decor-floral.svg" alt="Floral decor style blooming rose cluster and sage leaves icon" width="68" height="68">
+              <div>
+                <span class="decor-badge">Botanical Romance</span>
+                <h3>Floral</h3>
+              </div>
+            </div>
+            <p>
+              Lush garden-inspired arrangements in soft blush, dusty rose, and ivory blooms framed by
+              cascading sage foliage.
+            </p>
+            <ul class="decor-meta">
+              <li><strong>Illustrative Palette:</strong> Ivory, blush, dusty rose &amp; sage</li>
+              <li><strong>Focal Feature:</strong> Layered flower arch &amp; petal runner</li>
+              <li><strong>Best Suited For:</strong> Daytime Nikkah or garden Walima</li>
+            </ul>
+            <button
+              type="button"
+              class="card-select-btn"
+              data-decor-select="Floral"
+              aria-pressed="false"
+            >
+              Choose Floral
+            </button>
+          </article>
+
+          <article class="decor-card" data-decor-card="Minimal">
+            <div class="decor-card-top">
+              <img class="decor-card-icon" src="images/decor-minimal.svg" alt="Minimal decor style clean botanical arch and single stem icon" width="68" height="68">
+              <div>
+                <span class="decor-badge decor-badge--sage">Modern Serenity</span>
+                <h3>Minimal</h3>
+              </div>
+            </div>
+            <p>
+              Clean architectural lines, airy negative space, sculptural bud vases, and understated
+              warm-ivory linen styling.
+            </p>
+            <ul class="decor-meta">
+              <li><strong>Illustrative Palette:</strong> Crisp ivory, muted sage &amp; warm mocha</li>
+              <li><strong>Focal Feature:</strong> Clean geometric frame &amp; taper candles</li>
+              <li><strong>Best Suited For:</strong> Intimate Nikkah or modern reception</li>
+            </ul>
+            <button
+              type="button"
+              class="card-select-btn"
+              data-decor-select="Minimal"
+              aria-pressed="false"
+            >
+              Choose Minimal
+            </button>
+          </article>
+
+          <article class="decor-card" data-decor-card="Traditional">
+            <div class="decor-card-top">
+              <img class="decor-card-icon" src="images/decor-traditional.svg" alt="Traditional decor style heritage scalloped arch and floral garland icon" width="68" height="68">
+              <div>
+                <span class="decor-badge decor-badge--mocha">Heritage Charm</span>
+                <h3>Traditional</h3>
+              </div>
+            </div>
+            <p>
+              Classic scalloped arches, draped silk canopies, fragrant floral garlands, and warm lantern
+              glow celebrating timeless customs.
+            </p>
+            <ul class="decor-meta">
+              <li><strong>Illustrative Palette:</strong> Warm rose, ivory, heritage mocha &amp; sage</li>
+              <li><strong>Focal Feature:</strong> Scalloped stage arch &amp; hanging garlands</li>
+              <li><strong>Best Suited For:</strong> Festive Mehndi or formal Baraat</li>
+            </ul>
+            <button
+              type="button"
+              class="card-select-btn"
+              data-decor-select="Traditional"
+              aria-pressed="false"
+            >
+              Choose Traditional
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="customization-form-section" aria-labelledby="custom-heading">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="custom-heading">Configure &amp; Save Event Customization</h2>
+          <p>Complete all required (*) fields below to validate and persist your setup under <code>localStorage.custom</code>.</p>
+        </div>
+
+        <div class="planner-layout">
+          <form class="panel" id="custom-form" novalidate aria-describedby="form-instructions">
+            <p id="form-instructions" class="fieldset-hint">
+              Fields marked with * are required. Use Tab to navigate controls and Space or Arrow keys to select decor options.
+            </p>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="event-name">Wedding Event *</label>
+                <select id="event-name" name="eventName" required aria-describedby="event-hint">
+                  <option value="">Select an event</option>
+                  <option value="Nikkah">Nikkah</option>
+                  <option value="Mehndi">Mehndi</option>
+                  <option value="Baraat">Baraat</option>
+                  <option value="Walima">Walima</option>
+                  <option value="Reception">Reception</option>
+                </select>
+                <span id="event-hint" class="field-hint">Choose the primary ceremony to customize.</span>
+              </div>
+
+              <div class="form-field">
+                <label for="guest-count">Guest Count (Positive Integer) *</label>
+                <input
+                  type="number"
+                  id="guest-count"
+                  name="guestCount"
+                  min="1"
+                  max="50000"
+                  step="1"
+                  required
+                  placeholder="e.g., 250"
+                  aria-describedby="guest-hint"
+                >
+                <span id="guest-hint" class="field-hint">Required whole number between 1 and 50,000.</span>
+              </div>
+
+              <div class="form-field">
+                <label for="event-date">Target Event Date *</label>
+                <input
+                  type="date"
+                  id="event-date"
+                  name="eventDate"
+                  required
+                  aria-describedby="date-hint"
+                >
+                <span id="date-hint" class="field-hint">Select a valid calendar date for this event.</span>
+              </div>
+
+              <div class="form-field">
+                <label for="venue-setting">Venue / Setting Type</label>
+                <input
+                  type="text"
+                  id="venue-setting"
+                  name="venueSetting"
+                  placeholder="e.g., Garden Courtyard (Illustrative)"
+                  autocomplete="off"
+                >
+              </div>
+            </div>
+
+            <fieldset class="planner-fieldset" id="decor-fieldset" aria-describedby="decor-fieldset-hint">
+              <legend>Decor Style *</legend>
+              <p id="decor-fieldset-hint" class="fieldset-hint">
+                Pick one signature decor aesthetic (Floral, Minimal, or Traditional).
+              </p>
+
+              <div class="radio-grid">
+                <label class="choice-option" for="decor-floral">
+                  <input type="radio" id="decor-floral" name="decorStyle" value="Floral">
+                  <span>
+                    <span class="choice-label-main">Floral</span>
+                    <span class="choice-label-sub">Lush blooms &amp; sage vines</span>
+                  </span>
+                </label>
+
+                <label class="choice-option" for="decor-minimal">
+                  <input type="radio" id="decor-minimal" name="decorStyle" value="Minimal">
+                  <span>
+                    <span class="choice-label-main">Minimal</span>
+                    <span class="choice-label-sub">Clean lines &amp; bud vases</span>
+                  </span>
+                </label>
+
+                <label class="choice-option" for="decor-traditional">
+                  <input type="radio" id="decor-traditional" name="decorStyle" value="Traditional">
+                  <span>
+                    <span class="choice-label-main">Traditional</span>
+                    <span class="choice-label-sub">Heritage arches &amp; garlands</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="planner-fieldset" id="accents-fieldset" aria-describedby="accents-fieldset-hint">
+              <legend>Custom Styling Accents</legend>
+              <p id="accents-fieldset-hint" class="fieldset-hint">
+                Checked accents are saved in the <code>selected</code> array inside <code>localStorage.custom</code>.
+              </p>
+
+              <div class="checkbox-grid">
+                <label class="choice-option" for="accent-centerpieces">
+                  <input type="checkbox" id="accent-centerpieces" name="customOption" value="Fresh Floral Centerpieces">
+                  <span>
+                    <span class="choice-label-main">Fresh Floral Centerpieces</span>
+                    <span class="choice-label-sub">Seasonal ivory &amp; blush table arrangements</span>
+                  </span>
+                </label>
+
+                <label class="choice-option" for="accent-backdrop">
+                  <input type="checkbox" id="accent-backdrop" name="customOption" value="Custom Stage Backdrop">
+                  <span>
+                    <span class="choice-label-main">Custom Stage Backdrop</span>
+                    <span class="choice-label-sub">Tailored arch &amp; couple seating styling</span>
+                  </span>
+                </label>
+
+                <label class="choice-option" for="accent-lighting">
+                  <input type="checkbox" id="accent-lighting" name="customOption" value="Warm Candle & Fairy Lighting">
+                  <span>
+                    <span class="choice-label-main">Warm Candle &amp; Fairy Lighting</span>
+                    <span class="choice-label-sub">Soft evening ambient illumination</span>
+                  </span>
+                </label>
+
+                <label class="choice-option" for="accent-signage">
+                  <input type="checkbox" id="accent-signage" name="customOption" value="Calligraphy Welcome Signage">
+                  <span>
+                    <span class="choice-label-main">Calligraphy Welcome Signage</span>
+                    <span class="choice-label-sub">Easel welcome board &amp; table cards</span>
+                  </span>
+                </label>
+
+                <label class="choice-option" for="accent-sound">
+                  <input type="checkbox" id="accent-sound" name="customOption" value="Acoustic Ambience & Sound">
+                  <span>
+                    <span class="choice-label-main">Acoustic Ambience &amp; Sound</span>
+                    <span class="choice-label-sub">Ceremony mic setup &amp; gentle background music</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form-field form-field-full">
+              <label for="custom-notes">Customization &amp; Layout Notes</label>
+              <textarea
+                id="custom-notes"
+                name="customNotes"
+                rows="3"
+                placeholder="e.g., Round banquet tables with ivory linens and dusty rose floral runners."
+              ></textarea>
+            </div>
+
+            <div id="form-error" class="feedback-banner feedback-error" role="alert" aria-live="assertive" hidden></div>
+            <div id="save-status" class="feedback-banner feedback-success" role="status" aria-live="polite" hidden></div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" id="save-custom-btn">Save Customization</button>
+              <button type="button" class="btn btn-secondary" id="load-example-btn">Load Illustrative Example</button>
+              <button type="button" class="btn btn-outline" id="clear-custom-btn">Clear Customization</button>
+            </div>
+          </form>
+
+          <aside class="panel summary-panel" aria-labelledby="summary-heading">
+            <div>
+              <h3 id="summary-heading">Customization Summary</h3>
+              <p class="fieldset-hint">Reflects the current JSON stored under <code>localStorage.custom</code>.</p>
+            </div>
+
+            <div class="summary-highlight">
+              <div class="summary-highlight-title" id="summary-event-decor">No customization saved yet</div>
+              <div class="summary-highlight-sub" id="summary-subline">Choose an event, guest count, decor style, and date to save</div>
+            </div>
+
+            <div>
+              <strong>Styling Accents (<span id="summary-accent-count">0</span>):</strong>
+              <ul class="summary-tags" id="summary-tags" aria-live="polite">
+                <li><span class="fieldset-hint">No styling accents checked.</span></li>
+              </ul>
+            </div>
+
+            <dl class="summary-details">
+              <div class="summary-row">
+                <dt>Event</dt>
+                <dd id="summary-event">Not set</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Guest Count</dt>
+                <dd id="summary-guests">Not set</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Decor Style</dt>
+                <dd id="summary-decor">Not set</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Event Date</dt>
+                <dd id="summary-date">Not set</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Venue Setting</dt>
+                <dd id="summary-venue">Not set</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Linked Modules</dt>
+                <dd id="summary-linked">No prior modules saved</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Last Saved</dt>
+                <dd id="summary-updated">Not saved yet</dd>
+              </div>
+            </dl>
+
+            <details>
+              <summary>Inspect saved <code>custom</code> JSON</summary>
+              <pre class="code-preview" id="json-preview">{}</pre>
+            </details>
+
+            <div class="handoff-box">
+              <h3>Review on Dashboard</h3>
+              <p>View your combined Events, Package, and Customization plan on the Planning Dashboard, or continue to Module 4.</p>
+              <div class="handoff-actions">
+                <a class="btn btn-sage" href="pages/dashboard.html" id="dashboard-link">
+                  Go to Dashboard &rarr;
+                </a>
+                <a class="btn btn-outline" href="../Abdul%20Rafay%204/index.html" id="next-module-link">
+                  Abdul Rafay 4 &rarr;
+                </a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Petal &amp; Promise &middot; Event Customization Module (Abdul Rafay 3) &middot; Illustrative data only.</p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="../Abdul%20Rafay%201/index.html">Abdul Rafay 1 (Events)</a>
+        <a href="../Abdul%20Rafay%202/index.html">Abdul Rafay 2 (Packages)</a>
+        <a href="index.html">Customization</a>
+        <a href="pages/dashboard.html">Dashboard</a>
+        <a href="../Abdul%20Rafay%204/index.html">Abdul Rafay 4</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
