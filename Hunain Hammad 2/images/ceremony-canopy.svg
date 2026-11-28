@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" width="280" height="180" role="img" aria-label="Heritage ceremony canopy draped in blush and ivory">
+  <rect width="280" height="180" rx="14" fill="#FFF9F5"/>
+  <path d="M44 46 L140 20 L236 46 Z" fill="#F3D7DF" stroke="#554A45" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="54" y="46" width="10" height="114" fill="#FFF9F5" stroke="#554A45" stroke-width="1.8"/>
+  <rect x="216" y="46" width="10" height="114" fill="#FFF9F5" stroke="#554A45" stroke-width="1.8"/>
+  <path d="M64 48 Q102 82 140 48 Q178 82 216 48" fill="none" stroke="#D49AA8" stroke-width="2.5"/>
+  <circle cx="140" cy="48" r="14" fill="#D49AA8" stroke="#FFF9F5" stroke-width="2"/>
+  <ellipse cx="96" cy="52" rx="14" ry="5" fill="#A3AC96"/>
+  <ellipse cx="184" cy="52" rx="14" ry="5" fill="#A3AC96"/>
+  <rect x="108" y="114" width="64" height="24" rx="6" fill="#EEF1EA" stroke="#A3AC96" stroke-width="1.6"/>
+</svg>
