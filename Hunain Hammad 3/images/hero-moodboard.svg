@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" role="img" aria-label="Wedding moodboard collage with floral frames and palette swatches">
+  <rect width="560" height="400" rx="22" fill="#FFF9F5"/>
+  <circle cx="470" cy="80" r="64" fill="#F3D7DF" opacity="0.5"/>
+  <circle cx="88" cy="328" r="70" fill="#EEF1EA" opacity="0.8"/>
+
+  <!-- Left Moodboard Frame -->
+  <rect x="40" y="42" width="210" height="250" rx="14" fill="#FAF0F3" stroke="#D49AA8" stroke-width="2"/>
+  <circle cx="145" cy="140" r="52" fill="#F3D7DF" stroke="#D49AA8" stroke-width="2"/>
+  <circle cx="145" cy="140" r="30" fill="#FFF9F5"/>
+  <circle cx="145" cy="140" r="12" fill="#D49AA8"/>
+  <ellipse cx="96" cy="176" rx="22" ry="9" transform="rotate(-30 96 176)" fill="#A3AC96"/>
+  <ellipse cx="194" cy="176" rx="22" ry="9" transform="rotate(30 194 176)" fill="#A3AC96"/>
+  <rect x="74" y="232" width="142" height="32" rx="16" fill="#FFF9F5" stroke="#554A45" stroke-width="1.5"/>
+  <text x="145" y="253" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#554A45">Blush Peonies</text>
+
+  <!-- Right Top Card -->
+  <rect x="278" y="42" width="242" height="144" rx="14" fill="#FFFFFF" stroke="#A3AC96" stroke-width="2"/>
+  <path d="M322 146 V92 C322 68, 368 58, 399 58 C430 58, 476 68, 476 92 V146" fill="#EEF1EA" stroke="#A3AC96" stroke-width="1.8"/>
+  <circle cx="399" cy="96" r="16" fill="#F3D7DF" stroke="#D49AA8" stroke-width="1.6"/>
+  <text x="399" y="169" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#554A45">Ceremony &amp; Venues</text>
+
+  <!-- Right Bottom Palette Swatches -->
+  <rect x="278" y="206" width="242" height="150" rx="14" fill="#FFFFFF" stroke="#D49AA8" stroke-width="2"/>
+  <text x="300" y="236" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#3E3531">Curated Palette</text>
+  <circle cx="316" cy="278" r="20" fill="#FFF9F5" stroke="#554A45" stroke-width="1.5"/>
+  <circle cx="358" cy="278" r="20" fill="#F3D7DF" stroke="#D49AA8" stroke-width="1.5"/>
+  <circle cx="400" cy="278" r="20" fill="#D49AA8" stroke="#554A45" stroke-width="1.2"/>
+  <circle cx="442" cy="278" r="20" fill="#A3AC96" stroke="#554A45" stroke-width="1.2"/>
+  <circle cx="484" cy="278" r="20" fill="#554A45"/>
+  <text x="399" y="330" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#554A45">Ivory · Blush · Rose · Sage · Mocha</text>
+
+  <!-- Bottom Left Badge -->
+  <rect x="40" y="312" width="210" height="44" rx="22" fill="#554A45"/>
+  <text x="145" y="339" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#FFF9F5">Inspiration Gallery · Page 02</text>
+</svg>

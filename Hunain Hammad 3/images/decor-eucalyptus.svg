@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" width="280" height="180" role="img" aria-label="Sage and eucalyptus reception table garland">
+  <rect width="280" height="180" rx="14" fill="#EEF1EA"/>
+  <rect x="28" y="88" width="224" height="44" rx="10" fill="#FFF9F5" stroke="#554A45" stroke-width="1.8"/>
+  <path d="M40 94 Q90 76 140 94 T240 94" fill="none" stroke="#A3AC96" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#A3AC96">
+    <ellipse cx="66" cy="86" rx="14" ry="6" transform="rotate(-22 66 86)"/>
+    <ellipse cx="104" cy="96" rx="14" ry="6" transform="rotate(18 104 96)"/>
+    <ellipse cx="142" cy="84" rx="14" ry="6" transform="rotate(-15 142 84)"/>
+    <ellipse cx="182" cy="96" rx="14" ry="6" transform="rotate(20 182 96)"/>
+    <ellipse cx="216" cy="86" rx="14" ry="6" transform="rotate(-20 216 86)"/>
+  </g>
+  <rect x="86" y="48" width="12" height="36" rx="3" fill="#FFF9F5" stroke="#554A45" stroke-width="1.5"/>
+  <path d="M92 36 C96 42, 96 46, 92 49 C88 46, 88 42, 92 36 Z" fill="#D49AA8"/>
+  <rect x="182" y="48" width="12" height="36" rx="3" fill="#FFF9F5" stroke="#554A45" stroke-width="1.5"/>
+  <path d="M188 36 C192 42, 192 46, 188 49 C184 46, 184 42, 188 36 Z" fill="#D49AA8"/>
+  <circle cx="140" cy="92" r="12" fill="#F3D7DF" stroke="#D49AA8" stroke-width="1.5"/>
+</svg>
