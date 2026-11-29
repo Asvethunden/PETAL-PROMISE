@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 96" width="120" height="96" role="img" aria-label="Budget planning ledger illustration">
+  <rect x="14" y="14" width="76" height="68" rx="10" fill="#FFF9F5" stroke="#554A45" stroke-width="2"/>
+  <line x1="26" y1="32" x2="74" y2="32" stroke="#D49AA8" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="26" y1="46" x2="64" y2="46" stroke="#A3AC96" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="26" y1="60" x2="56" y2="60" stroke="#A3AC96" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="88" cy="64" r="18" fill="#F3D7DF" stroke="#D49AA8" stroke-width="2"/>
+  <text x="88" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#554A45">$</text>
+</svg>

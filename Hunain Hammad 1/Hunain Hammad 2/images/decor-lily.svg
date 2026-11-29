@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" width="280" height="180" role="img" aria-label="Ivory star lily stem arrangement">
+  <rect width="280" height="180" rx="14" fill="#FFF9F5"/>
+  <ellipse cx="140" cy="150" rx="70" ry="11" fill="#FAF0F3"/>
+  <path d="M140 148 V68" stroke="#A3AC96" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="112" cy="118" rx="22" ry="8" transform="rotate(-32 112 118)" fill="#A3AC96"/>
+  <ellipse cx="168" cy="118" rx="22" ry="8" transform="rotate(32 168 118)" fill="#A3AC96"/>
+  <g fill="#F3D7DF" stroke="#D49AA8" stroke-width="1.5">
+    <ellipse cx="140" cy="50" rx="11" ry="25"/>
+    <ellipse cx="110" cy="70" rx="24" ry="11" transform="rotate(-25 110 70)"/>
+    <ellipse cx="170" cy="70" rx="24" ry="11" transform="rotate(25 170 70)"/>
+    <ellipse cx="118" cy="90" rx="20" ry="10" transform="rotate(25 118 90)"/>
+    <ellipse cx="162" cy="90" rx="20" ry="10" transform="rotate(-25 162 90)"/>
+  </g>
+  <circle cx="140" cy="70" r="8" fill="#554A45"/>
+</svg>

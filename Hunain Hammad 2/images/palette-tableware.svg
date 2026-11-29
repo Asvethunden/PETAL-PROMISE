@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" width="280" height="180" role="img" aria-label="Mocha and sage linen place setting">
+  <rect width="280" height="180" rx="14" fill="#FAF0F3"/>
+  <rect x="34" y="32" width="212" height="116" rx="12" fill="#EEF1EA" stroke="#A3AC96" stroke-width="1.8"/>
+  <circle cx="140" cy="90" r="44" fill="#FFF9F5" stroke="#554A45" stroke-width="2"/>
+  <circle cx="140" cy="90" r="30" fill="#FAF0F3" stroke="#D49AA8" stroke-width="1.5"/>
+  <ellipse cx="140" cy="90" rx="14" ry="7" fill="#A3AC96"/>
+  <line x1="74" y1="58" x2="74" y2="122" stroke="#554A45" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="206" y1="58" x2="206" y2="122" stroke="#554A45" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

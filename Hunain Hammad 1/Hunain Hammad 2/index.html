@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Petal &amp; Promise Inspiration Gallery (Hunain Hammad 2) — browse curated wedding florals, ceremonies, venues, and color palettes, filter by tone, preview details, and build your saved moodboard.">
+  <title>Petal &amp; Promise | Inspiration Gallery (Hunain Hammad 2)</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo-emblem.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/gallery.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <div class="header-top-row">
+        <a class="brand" href="../Hunain%20Hammad%201/index.html" aria-label="Petal &amp; Promise Home">
+          <img src="images/logo-emblem.svg" alt="Petal &amp; Promise floral crest" width="40" height="40">
+          <span class="brand-text">
+            <span class="brand-title">Petal &amp; Promise</span>
+            <span class="brand-subtitle">Hunain Hammad 2 &middot; Inspiration Gallery</span>
+          </span>
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="mobile-nav-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <span>Menu</span>
+        </button>
+      </div>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list nav-pipe-list">
+          <li><a class="nav-link" href="../Hunain%20Hammad%201/index.html">Home</a></li>
+          <li><a class="nav-link is-active" href="./index.html" aria-current="page">Inspiration Gallery</a></li>
+          <li><a class="nav-link" href="../Traditions/index.html">Traditions</a></li>
+          <li><a class="nav-link" href="../Vendors/index.html">Services</a></li>
+          <li><a class="nav-link" href="../Timeline%20%26%20Checklist/index.html">Events</a></li>
+          <li><a class="nav-link" href="../Budget%20Planning/index.html">Budget</a></li>
+          <li class="nav-dropdown-item">
+            <button
+              type="button"
+              class="nav-link nav-dropdown-trigger"
+              id="all-pages-toggle"
+              aria-expanded="false"
+              aria-controls="all-pages-panel"
+            >
+              All 15 Pages <span aria-hidden="true">&#9662;</span>
+            </button>
+            <div class="nav-mega-panel" id="all-pages-panel" hidden>
+              <div class="mega-panel-header">
+                <p class="mega-panel-title">All 15 Wedding Planner Pages</p>
+                <a class="text-link" href="pages/guide.html">Open Moodboard Guide</a>
+              </div>
+              <ol class="mega-page-grid">
+                <li><a href="../Hunain%20Hammad%201/index.html">1. Home (Hunain Hammad 1)</a></li>
+                <li><a href="./index.html" aria-current="page">2. Inspiration Gallery (Hunain Hammad 2)</a></li>
+                <li><a href="../Budget%20Planning/index.html">3. Budget Planning</a></li>
+                <li><a href="../Traditions/index.html">4. Traditions</a></li>
+                <li><a href="../Venues/index.html">5. Venues</a></li>
+                <li><a href="../Guest%20List/index.html">6. Guest List</a></li>
+                <li><a href="../Timeline%20%26%20Checklist/index.html">7. Timeline &amp; Checklist</a></li>
+                <li><a href="../Vendors/index.html">8. Vendors (Services)</a></li>
+                <li><a href="../Catering%20%26%20Menu/index.html">9. Catering &amp; Menu</a></li>
+                <li><a href="../Floral%20%26%20Decor/index.html">10. Floral &amp; Decor</a></li>
+                <li><a href="../Attire%20%26%20Beauty/index.html">11. Attire &amp; Beauty</a></li>
+                <li><a href="../Invitations%20%26%20RSVP/index.html">12. Invitations &amp; RSVP</a></li>
+                <li><a href="../Photography%20%26%20Music/index.html">13. Photography &amp; Music</a></li>
+                <li><a href="../Seating%20Chart/index.html">14. Seating Chart</a></li>
+                <li><a href="../Honeymoon%20%26%20Gifts/index.html">15. Honeymoon &amp; Gifts</a></li>
+              </ol>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="gallery-hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-frame">
+          <p class="eyebrow">Page 02 &middot; Curated Moodboard</p>
+          <h1 id="gallery-hero-heading">Wedding Inspiration Gallery</h1>
+          <p class="hero-lead">
+            Browse floral arrangements, ceremony arches, sunlit venues, and curated palettes. Every saved pick syncs locally with your Page 1 <strong>My Wedding</strong> dashboard.
+          </p>
+
+          <div class="hero-status-pill" id="synced-profile-banner" aria-live="polite">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="synced-profile-text">0 saved inspiration items &middot; Ready to curate your wedding moodboard.</span>
+          </div>
+
+          <div class="hero-stats-row" aria-label="Gallery quick summary">
+            <div class="stat-chip">
+              <span class="stat-value" id="stat-curated-count">12</span>
+              <span class="stat-label">Curated Looks</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-value" id="stat-saved-count">0</span>
+              <span class="stat-label">Saved Looks</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-value" id="stat-custom-count">0</span>
+              <span class="stat-label">Custom Notes</span>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#gallery-explorer">Browse All Looks</a>
+            <a class="btn btn-secondary" href="#saved-moodboard">My Moodboard (<span id="hero-moodboard-count">0</span>)</a>
+            <a class="btn btn-outline" href="../Hunain%20Hammad%201/index.html#my-wedding-dashboard">&larr; Back to Home Dashboard</a>
+          </div>
+        </div>
+
+        <figure class="hero-artwork">
+          <img
+            src="images/hero-moodboard.svg"
+            alt="Curated wedding moodboard collage featuring blush peonies, conservatory arches, and the Ivory, Blush, Rose, Sage, and Mocha palette"
+            width="560"
+            height="400"
+          >
+          <figcaption class="artwork-caption">
+            Petal &amp; Promise Signature Tones &mdash; Ivory, Blush, Rose, Sage &amp; Mocha
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="divider-wrap" aria-hidden="true">
+      <img src="images/floral-divider.svg" alt="" width="600" height="48">
+    </div>
+
+    <!-- Inspiration Gallery Explorer -->
+    <section class="section section-tinted" id="gallery-explorer" aria-labelledby="explorer-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Filter &amp; Curate</p>
+          <h2 id="explorer-heading">Explore floral, ceremony &amp; venue inspiration</h2>
+          <p class="section-subtitle">
+            Filter by category, palette tone, or keyword. Click <strong>Quick Preview</strong> for styling notes or save directly to your moodboard.
+          </p>
+        </div>
+
+        <div class="filter-panel" aria-label="Gallery filters">
+          <div class="filter-row">
+            <span class="filter-group-label">Category:</span>
+            <div class="filter-chips" role="group" aria-label="Filter by category">
+              <button type="button" class="filter-chip is-selected" data-category-filter="all" aria-pressed="true">All Inspiration (12)</button>
+              <button type="button" class="filter-chip" data-category-filter="floral-decor" aria-pressed="false">Floral Decor</button>
+              <button type="button" class="filter-chip" data-category-filter="ceremony" aria-pressed="false">Ceremony</button>
+              <button type="button" class="filter-chip" data-category-filter="venues" aria-pressed="false">Venues</button>
+              <button type="button" class="filter-chip" data-category-filter="attire-palette" aria-pressed="false">Palettes &amp; Tableware</button>
+              <button type="button" class="filter-chip" data-category-filter="lighting-tablescape" aria-pressed="false">Lighting</button>
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-group-label">Palette Tone:</span>
+            <div class="filter-chips" role="group" aria-label="Filter by color tone">
+              <button type="button" class="tone-chip is-selected" data-tone-filter="all" aria-pressed="true">All Tones</button>
+              <button type="button" class="tone-chip" data-tone-filter="blush-rose" aria-pressed="false">
+                <span class="tone-dot" style="background-color: #D49AA8;" aria-hidden="true"></span> Blush &amp; Rose
+              </button>
+              <button type="button" class="tone-chip" data-tone-filter="ivory-classic" aria-pressed="false">
+                <span class="tone-dot" style="background-color: #FFF9F5;" aria-hidden="true"></span> Ivory Classic
+              </button>
+              <button type="button" class="tone-chip" data-tone-filter="sage-botanical" aria-pressed="false">
+                <span class="tone-dot" style="background-color: #A3AC96;" aria-hidden="true"></span> Sage Botanical
+              </button>
+              <button type="button" class="tone-chip" data-tone-filter="mocha-warmth" aria-pressed="false">
+                <span class="tone-dot" style="background-color: #554A45;" aria-hidden="true"></span> Mocha Warmth
+              </button>
+            </div>
+          </div>
+
+          <div class="filter-controls-bar">
+            <div class="search-field-wrap">
+              <label class="visually-hidden" for="gallery-search">Search inspiration looks</label>
+              <input
+                type="search"
+                id="gallery-search"
+                class="gallery-search-input"
+                placeholder="Search florals, arches, lanterns, venues..."
+                autocomplete="off"
+              >
+            </div>
+
+            <div class="sort-and-toggle">
+              <label class="sort-label" for="gallery-sort">Sort:</label>
+              <select id="gallery-sort" class="gallery-sort-select">
+                <option value="featured">Featured Order</option>
+                <option value="saved-first">Saved Looks First</option>
+                <option value="alpha">Alphabetical (A&ndash;Z)</option>
+              </select>
+
+              <label class="saved-only-toggle">
+                <input type="checkbox" id="saved-only-checkbox">
+                <span>Saved only</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <p class="gallery-results-meta" id="gallery-results-status" aria-live="polite">Showing 12 of 12 curated looks.</p>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <!-- 1: Core shared item (Rose decor) -->
+          <article class="inspiration-card" data-id="rose-decor" data-category="floral-decor" data-tone="blush-rose" data-title="Rose decor" data-order="1" data-shared="true">
+            <div class="card-media-wrap">
+              <img src="images/decor-rose.svg" alt="Blush and rose centerpiece illustration framed with sage foliage" width="280" height="180">
+              <span class="card-sync-badge">Synced with Home</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta-row">
+                <span class="gallery-tag">Floral Decor</span>
+                <span class="palette-dots" aria-label="Blush, Rose, Ivory, Sage palette">
+                  <span style="background-color: #F3D7DF;"></span>
+                  <span style="background-color: #D49AA8;"></span>
+                  <span style="background-color: #A3AC96;"></span>
+                </span>
+              </div>
+              <h3>Rose decor</h3>
+              <p>Soft blush garden roses layered with sage leaves for sweetheart tables and ceremony aisles.</p>
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary gallery-save-btn" data-inspiration-id="rose-decor" aria-pressed="false">Save Rose</button>
+                <button type="button" class="btn btn-ghost preview-btn" data-preview-id="rose-decor">Quick Preview</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2: Core shared item (Lily decor) -->
+          <article class="inspiration-card" data-id="lily-decor" data-category="floral-decor" data-tone="ivory-classic" data-title="Lily decor" data-order="2" data-shared="true">
+            <div class="card-media-wrap">
+              <img src="images/decor-lily.svg" alt="Ivory and blush lily stem arrangement illustration" width="280" height="180">
+              <span class="card-sync-badge">Synced with Home</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta-row">
+                <span class="gallery-tag">Floral Decor</span>
+                <span class="palette-dots" aria-label="Ivory, Blush, Mocha palette">
+                  <span style="background-color: #FFF9F5;"></span>
+                  <span style="background-color: #F3D7DF;"></span>
+                  <span style="background-color: #554A45;"></span>
+                </span>
+              </div>
+              <h3>Lily decor</h3>
+              <p>Ivory star lilies accented with dusty rose blooms for graceful, fragrant reception centerpieces.</p>
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary gallery-save-btn" data-inspiration-id="lily-decor" aria-pressed="false">Save Lily</button>
+                <button type="button" class="btn btn-ghost preview-btn" data-preview-id="lily-decor">Quick Preview</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3: Core shared item (Peony arch) -->
+          <article class="inspiration-card" data-id="peony-arch" data-category="floral-decor" data-tone="blush-rose" data-title="Peony arch" data-order="3" data-shared="true">
+            <div class="card-media-wrap">
+              <img src="images/decor-peony-arch.svg" alt="Asymmetric floral arch with blush peonies and sage foliage" width="280" height="180">
+              <span class="card-sync-badge">Synced with Home</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta-row">
+                <span class="gallery-tag">Floral Decor</span>
+                <span class="palette-dots" aria-label="Ivory, Blush, Rose, Sage palette">
+                  <span style="background-color: #FFF9F5;"></span>
+                  <span style="background-color: #F3D7DF;"></span>
+                  <span style="background-color: #D49AA8;"></span>
+                </span>
+              </div>
+              <h3>Peony arch</h3>
+              <p>Lush asymmetric floral arch framing your vows in ivory, blush, rose, and natural sage.</p>
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary gallery-save-btn" data-inspiration-id="peony-arch" aria-pressed="false">Save Peony Arch</button>
+                <button type="button" class="btn btn-ghost preview-btn" data-preview-id="peony-arch">Quick Preview</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4: Sage & Eucalyptus Garland -->
+          <article class="inspiration-card" data-id="eucalyptus-garland" data-category="floral-decor" data-tone="sage-botanical" data-title="Eucalyptus table garland" data-order="4">
+            <div class="card-media-wrap">
+              <img src="images/decor-eucalyptus.svg" alt="Sage and eucalyptus reception table garland with taper candles" width="280" height="180">
+            </div>
+            <div class="card-body">
+              <div class="card-meta-row">
+                <span class="gallery-tag">Floral Decor</span>
+                <span class="palette-dots" aria-label="Sage, Ivory, Rose palette">
+                  <span style="background-color: #A3AC96;"></span>
+                  <span style="background-color: #FFF9F5;"></span>
+                  <span style="background-color: #D49AA8;"></span>
+                </span>
+              </div>
+              <h3>Eucalyptus table garland</h3>
+              <p>Trailing silver-dollar eucalyptus runners dotted with ivory taper candles and blush buds.</p>
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary gallery-save-btn" data-inspiration-id="eucalyptus-garland" aria-pressed="false">Save Garland</button>
+                <button type="button" class="btn btn-ghost preview-btn" data-preview-id="eucalyptus-garland">Quick Preview</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5: Core shared item (Lantern aisle) -->
+          <article class="inspiration-card" data-id="lantern-aisle" data-category="ceremony" data-tone="mocha-warmth" data-title="Lantern aisle" data-order="5" data-shared="true">
+            <div class="card-media-wrap">
+              <img src="images/ceremony-lantern.svg" alt="Ceremonial lantern and floral garland aisle illustration" width="280" height="180">
+              <span class="card-sync-badge">Synced with Home</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta-row">
+                <span class="gallery-tag">Ceremony</span>
+                <span class="palette-dots" aria-label="Mocha, Blush, Sage palette">
+                  <span style="background-color: #554A45;"></span>
+                  <span style="background-color: #F3D7DF;"></span>
+                  <span style="background-color: #A3AC96;"></span>
+                </span>
+              </div>
+              <h3>Lantern aisle</h3>
+              <p>Warm mocha-framed lanterns paired with blush rose clusters for twilight ceremony walkways.</p>
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary gallery-save-btn" data-inspiration-id="lantern-aisle" aria-pressed="false">Save Lantern Aisle</button>
+                <button type="button" class="btn btn-ghost preview-btn" data-preview-id="lantern-aisle">Quick Preview</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6: Heritage Ceremony Canopy -->
+          <article class="inspiration-card" data-id="heritage-canopy" data-category="ceremony" data-tone="blush-rose" data-title="Heritage ceremony canopy" data-order="6">
+            <div class="card-media-wrap">
+              <img src="images/ceremony-canopy.svg" alt="Draped blush and ivory ceremony canopy with floral swags" width="280" height="180">
+            </div>
+            <div class="card-body">
+              <div class="card-meta-row">
+                <span class="gallery-tag">Ceremony</span>
+                <span class="palette-dots" aria-label="Blush, Rose, Mocha palette">
+                  <span style="background-color: #F3D7DF;"></span>
+                  <span style="background-color: #D49AA8;"></span>
+                  <span style="background-color: #554A45;"></span>
+                </span>
+              </div>
+              <h3>Heritage ceremony canopy</h3>
+              <p>Four-pillar draped mandap or nikah canopy adorned with cascading rose garlands and sage greens.</p>
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary gallery-save-btn" data-inspiration-id="heritage-canopy" aria-pressed="false">Save Canopy</button>
+                <button type="button" class="btn btn-ghost preview-btn" data-preview-id="heritage-canopy">Quick Preview</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7: Meadow Petal Walk -->
+          <article class="inspiration-card" data-id="meadow-vows" data-category="ceremony" data-tone="sage-botanical" data-title="Meadow petal vows" data-order="7">
+            <div class="card-media-wrap">
+              <img src="images/ceremony-meadow.svg" alt="Outdoor meadow seating and scattered rose petals" width="280" height="180">
+            </div>
+            <div class="card-body">
+              <div class="card-meta-row">
+                <span class="gallery-tag">Ceremony</span>
+                <span class="palette-dots" aria-label="Sage, Rose, Ivory palette">
+                  <span style="background-color: #A3AC96;"></span>
+                  <span style="background-color: #D49AA8;"></span>
+                  <span style="background-color: #FFF9F5;"></span>
+                </span>
+              </div>
+              <h3>Meadow petal vows</h3>
+              <p>Curved wooden guest seating nestled in a sunlit lawn with scattered blush rose petals.</p>
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary gallery-save-btn" data-inspiration-id="meadow-vows" aria-pressed="false">Save Meadow Vows</button>
+                <button type="button" class="btn btn-ghost preview-btn" data-preview-id="meadow-vows">Quick Preview</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8: Core shared item (Garden pavilion) -->
+          <article class="inspiration-card" data-id="garden-pavilion" data-category="venues" data-tone="ivory-classic" data-title="Garden pavilion" data-order="8" data-shared="true">
+            <div class="card-media-wrap">
+              <img src="images/venue-pavilion.svg" alt="Open-air garden pavilion framed by blush rose blooms" width="280" height="180">
+              <span class="card-sync-badge">Synced with Home</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta-row">
+                <span class="gallery-tag">Venues</span>
+                <span class="palette-dots" aria-label="Ivory, Blush, Sage palette">
+                  <span style="background-color: #FFF9F5;"></span>
+                  <span style="background-color: #F3D7DF;"></span>
+                  <span style="background-color: #A3AC96;"></span>
+                </span>
+              </div>
+              <h3>Garden pavilion</h3>
+              <p>Open-air courtyard pavilion draped with soft ivory fabric and botanical corner clusters.</p>
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary gallery-save-btn" data-inspiration-id="garden-pavilion" aria-pressed="false">Save Pavilion</button>
+                <button type="button" class="btn btn-ghost preview-btn" data-preview-id="garden-pavilion">Quick Preview</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 9: Botanical Conservatory -->
+          <article class="inspiration-card" data-id="glasshouse-conservatory" data-category="venues" data-tone="sage-botanical" data-title="Glasshouse conservatory" data-order="9">
+            <div class="card-media-wrap">
+              <img src="images/venue-conservatory.svg" alt="Sunlit glasshouse conservatory with indoor botanicals" width="280" height="180">
+            </div>
+            <div class="card-body">
+              <div class="card-meta-row">
+                <span class="gallery-tag">Venues</span>
+                <span class="palette-dots" aria-label="Sage, Ivory, Mocha palette">
+                  <span style="background-color: #A3AC96;"></span>
+                  <span style="background-color: #FFF9F5;"></span>
+                  <span style="background-color: #554A45;"></span>
+                </span>
+              </div>
+              <h3>Glasshouse conservatory</h3>
+              <p>Daylight-filled glass conservatory surrounded by potted olive trees and pastel centerpieces.</p>
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary gallery-save-btn" data-inspiration-id="glasshouse-conservatory" aria-pressed="false">Save Glasshouse</button>
+                <button type="button" class="btn btn-ghost preview-btn" data-preview-id="glasshouse-conservatory">Quick Preview</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10: Blush & Ivory Palette -->
+          <article class="inspiration-card" data-id="blush-ivory-palette" data-category="attire-palette" data-tone="blush-rose" data-title="Blush &amp; ivory palette" data-order="10">
+            <div class="card-media-wrap">
+              <img src="images/palette-blush.svg" alt="Five swatch palette in ivory, blush, rose, sage, and mocha" width="280" height="180">
+            </div>
+            <div class="card-body">
+              <div class="card-meta-row">
+                <span class="gallery-tag">Palettes &amp; Tableware</span>
+                <span class="palette-dots" aria-label="Ivory, Blush, Rose, Sage, Mocha palette">
+                  <span style="background-color: #F3D7DF;"></span>
+                  <span style="background-color: #D49AA8;"></span>
+                  <span style="background-color: #A3AC96;"></span>
+                </span>
+              </div>
+              <h3>Blush &amp; ivory palette</h3>
+              <p>Cohesive bridesmaid silk, stationery ribbon, and floral tone guide anchored by deep mocha.</p>
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary gallery-save-btn" data-inspiration-id="blush-ivory-palette" aria-pressed="false">Save Palette</button>
+                <button type="button" class="btn btn-ghost preview-btn" data-preview-id="blush-ivory-palette">Quick Preview</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11: Mocha & Sage Tableware -->
+          <article class="inspiration-card" data-id="sage-linen-setting" data-category="attire-palette" data-tone="ivory-classic" data-title="Sage linen place setting" data-order="11">
+            <div class="card-media-wrap">
+              <img src="images/palette-tableware.svg" alt="Sage linen napkin, ivory stoneware plate, and mocha flatware" width="280" height="180">
+            </div>
+            <div class="card-body">
+              <div class="card-meta-row">
+                <span class="gallery-tag">Palettes &amp; Tableware</span>
+                <span class="palette-dots" aria-label="Ivory, Sage, Mocha palette">
+                  <span style="background-color: #FFF9F5;"></span>
+                  <span style="background-color: #A3AC96;"></span>
+                  <span style="background-color: #554A45;"></span>
+                </span>
+              </div>
+              <h3>Sage linen place setting</h3>
+              <p>Textured sage table linens layered with cream ceramic chargers, rose menus, and sprigs.</p>
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary gallery-save-btn" data-inspiration-id="sage-linen-setting" aria-pressed="false">Save Setting</button>
+                <button type="button" class="btn btn-ghost preview-btn" data-preview-id="sage-linen-setting">Quick Preview</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 12: Candlelight Courtyard Reception -->
+          <article class="inspiration-card" data-id="candlelight-courtyard" data-category="lighting-tablescape" data-tone="mocha-warmth" data-title="Candlelight courtyard" data-order="12">
+            <div class="card-media-wrap">
+              <img src="images/lighting-courtyard.svg" alt="Evening courtyard reception under warm canopy string lights and pillar candles" width="280" height="180">
+            </div>
+            <div class="card-body">
+              <div class="card-meta-row">
+                <span class="gallery-tag">Lighting</span>
+                <span class="palette-dots" aria-label="Mocha, Ivory, Blush palette">
+                  <span style="background-color: #554A45;"></span>
+                  <span style="background-color: #FFF9F5;"></span>
+                  <span style="background-color: #F3D7DF;"></span>
+                </span>
+              </div>
+              <h3>Candlelight courtyard</h3>
+              <p>Warm overhead bistro string lights paired with clustered pillar candles for evening dining.</p>
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary gallery-save-btn" data-inspiration-id="candlelight-courtyard" aria-pressed="false">Save Lighting</button>
+                <button type="button" class="btn btn-ghost preview-btn" data-preview-id="candlelight-courtyard">Quick Preview</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="gallery-empty" id="gallery-empty" hidden>
+          <p>No inspiration looks match your active category, tone, or search keyword.</p>
+          <button type="button" class="btn btn-secondary" id="reset-gallery-filters-btn">Reset All Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Saved Moodboard & Custom Inspiration Notes -->
+    <section class="section" id="saved-moodboard" aria-labelledby="moodboard-heading">
+      <div class="container moodboard-grid">
+        <div class="moodboard-panel">
+          <div class="section-header section-header-left">
+            <p class="eyebrow">Your Curated Collection</p>
+            <h2 id="moodboard-heading">Saved Moodboard</h2>
+            <p class="section-subtitle">
+              Items marked <em>Synced with Home</em> update <code>petalPromiseGallery</code> directly for Page 1, while your full Page 2 moodboard is stored in <code>petalPromiseGalleryPage2</code>.
+            </p>
+          </div>
+
+          <div class="harmony-box" aria-labelledby="harmony-heading">
+            <div class="subsection-header-row">
+              <h3 id="harmony-heading">Palette Harmony Strip</h3>
+              <span class="harmony-note" id="harmony-note">Save looks to build your palette</span>
+            </div>
+            <div class="harmony-strip" id="harmony-strip" aria-live="polite"></div>
+          </div>
+
+          <div class="saved-tray-box">
+            <div class="subsection-header-row">
+              <h3>Saved Curated Looks (<span id="tray-count">0</span>)</h3>
+              <div class="tray-action-links">
+                <button type="button" class="text-btn" id="load-sample-moodboard-btn">Load Sample Moodboard</button>
+                <button type="button" class="text-btn" id="clear-moodboard-btn" hidden>Clear All</button>
+              </div>
+            </div>
+            <ul class="saved-moodboard-list" id="saved-moodboard-list">
+              <li class="moodboard-empty">No looks saved yet. Click a Save button in the gallery above.</li>
+            </ul>
+          </div>
+
+          <div class="saved-tray-box" style="margin-top: 1.25rem;">
+            <div class="subsection-header-row">
+              <h3>Custom Inspiration Notes (<span id="custom-pin-count">0</span>)</h3>
+            </div>
+            <ul class="custom-pins-list" id="custom-pins-list">
+              <li class="moodboard-empty">No custom inspiration notes added yet.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Custom Inspiration Pin Form -->
+        <aside class="custom-pin-card" id="custom-pin-section" aria-labelledby="custom-pin-heading">
+          <p class="eyebrow">Personalize</p>
+          <h3 id="custom-pin-heading">Add a custom inspiration note</h3>
+          <p class="section-subtitle" style="margin-bottom: 1.25rem;">
+            Record florist ideas, family heirloom details, or venue lighting notes locally alongside your saved gallery cards.
+          </p>
+
+          <form id="custom-pin-form" novalidate>
+            <div class="form-field">
+              <label for="pin-title">Inspiration title <span class="required-mark" aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="pin-title"
+                name="pinTitle"
+                placeholder="e.g., Jasmine &amp; Blush Rose Chandelier"
+                autocomplete="off"
+                required
+                aria-describedby="pin-title-hint pin-title-error"
+              >
+              <p class="field-hint" id="pin-title-hint">3 to 60 characters.</p>
+              <p class="field-error" id="pin-title-error" role="alert" hidden></p>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="pin-category">Category <span class="required-mark" aria-hidden="true">*</span></label>
+                <select id="pin-category" name="pinCategory" required aria-describedby="pin-category-error">
+                  <option value="">Choose category...</option>
+                  <option value="floral-decor">Floral Decor</option>
+                  <option value="ceremony">Ceremony</option>
+                  <option value="venues">Venues</option>
+                  <option value="attire-palette">Palettes &amp; Tableware</option>
+                  <option value="lighting-tablescape">Lighting</option>
+                </select>
+                <p class="field-error" id="pin-category-error" role="alert" hidden></p>
+              </div>
+
+              <div class="form-field">
+                <label for="pin-tone">Palette tone <span class="required-mark" aria-hidden="true">*</span></label>
+                <select id="pin-tone" name="pinTone" required aria-describedby="pin-tone-error">
+                  <option value="">Choose tone...</option>
+                  <option value="blush-rose">Blush &amp; Rose</option>
+                  <option value="ivory-classic">Ivory Classic</option>
+                  <option value="sage-botanical">Sage Botanical</option>
+                  <option value="mocha-warmth">Mocha Warmth</option>
+                </select>
+                <p class="field-error" id="pin-tone-error" role="alert" hidden></p>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <div class="field-label-row">
+                <label for="pin-note">Styling note <span class="required-mark" aria-hidden="true">*</span></label>
+                <span class="char-counter" id="pin-note-count" aria-live="polite">0 / 200</span>
+              </div>
+              <textarea
+                id="pin-note"
+                name="pinNote"
+                rows="3"
+                maxlength="200"
+                placeholder="e.g., Hang above sweetheart table with soft warm fairy lights."
+                required
+                aria-describedby="pin-note-hint pin-note-error"
+              ></textarea>
+              <p class="field-hint" id="pin-note-hint">5 to 200 characters.</p>
+              <p class="field-error" id="pin-note-error" role="alert" hidden></p>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Add to Moodboard</button>
+              <button type="button" class="btn btn-ghost" id="reset-pin-form-btn">Reset Form</button>
+            </div>
+
+            <div class="form-feedback" id="pin-form-feedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Sibling Module Next-Step Banner -->
+    <section class="section section-tinted" aria-labelledby="continue-heading">
+      <div class="container">
+        <aside class="next-step-banner">
+          <div class="next-step-copy">
+            <p class="eyebrow">Connected 15-Page Workflow</p>
+            <h2 id="continue-heading" style="font-size: 1.5rem; margin-bottom: 0.35rem;">Turn saved inspiration into plans</h2>
+            <p>
+              Return to your Home dashboard to review checklist progress, or explore Floral &amp; Decor, Traditions, and Budget Planning with your saved state intact.
+            </p>
+          </div>
+          <div class="next-step-actions">
+            <a class="btn btn-primary" href="../Hunain%20Hammad%201/index.html#my-wedding-dashboard">View My Wedding Dashboard</a>
+            <a class="btn btn-secondary" href="../Floral%20%26%20Decor/index.html">Floral &amp; Decor &rarr;</a>
+            <a class="btn btn-outline" href="pages/guide.html">Moodboard Guide</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Quick Preview Modal -->
+  <div class="modal-backdrop" id="preview-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="Close preview">&times;</button>
+      <div class="modal-content-grid">
+        <div class="modal-media">
+          <img id="modal-image" src="images/decor-rose.svg" alt="" width="280" height="180">
+        </div>
+        <div class="modal-details">
+          <span class="gallery-tag" id="modal-category-tag">Floral Decor</span>
+          <h2 id="modal-title">Rose decor</h2>
+          <p id="modal-description"></p>
+          <dl class="modal-specs">
+            <div>
+              <dt>Palette Tone</dt>
+              <dd id="modal-tone"></dd>
+            </div>
+            <div>
+              <dt>Styling Tip</dt>
+              <dd id="modal-tip"></dd>
+            </div>
+            <div>
+              <dt>Estimated Tier</dt>
+              <dd id="modal-tier"></dd>
+            </div>
+          </dl>
+          <div class="modal-swatches" id="modal-swatches" aria-label="Color swatches"></div>
+          <div class="modal-actions">
+            <button type="button" class="btn btn-primary" id="modal-save-btn">Save to Moodboard</button>
+            <button type="button" class="btn btn-ghost" id="modal-close-secondary">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-brand-row">
+          <img src="images/logo-emblem.svg" alt="" width="36" height="36" aria-hidden="true">
+          <div>
+            <p class="footer-title">Petal &amp; Promise</p>
+            <p class="footer-tagline">Hunain Hammad 2 &middot; Inspiration Gallery</p>
+          </div>
+        </div>
+        <p class="footer-note">
+          Built with pure HTML5, CSS3, and vanilla JavaScript in the Petal &amp; Promise palette (Ivory, Blush, Rose, Sage, Mocha). Illustrative data only.
+        </p>
+        <p class="footer-wireframe-links">
+          <a href="pages/guide.html#styling-guide">Styling Guide</a>
+          <span aria-hidden="true"> | </span>
+          <a href="pages/guide.html#sitemap">All 15 Pages</a>
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer primary links">
+        <h3>Key Pages</h3>
+        <ul>
+          <li><a href="../Hunain%20Hammad%201/index.html">1. Home (Hunain Hammad 1)</a></li>
+          <li><a href="./index.html">2. Inspiration Gallery (Hunain Hammad 2)</a></li>
+          <li><a href="../Budget%20Planning/index.html">3. Budget Planning</a></li>
+          <li><a href="../Traditions/index.html">4. Traditions</a></li>
+          <li><a href="../Venues/index.html">5. Venues</a></li>
+          <li><a href="pages/guide.html">Moodboard Guide</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-nav" aria-label="Footer sibling modules">
+        <h3>Related Modules</h3>
+        <ul>
+          <li><a href="../Floral%20%26%20Decor/index.html">10. Floral &amp; Decor</a></li>
+          <li><a href="../Attire%20%26%20Beauty/index.html">11. Attire &amp; Beauty</a></li>
+          <li><a href="../Photography%20%26%20Music/index.html">13. Photography &amp; Music</a></li>
+          <li><a href="../Catering%20%26%20Menu/index.html">9. Catering &amp; Menu</a></li>
+          <li><a href="../Seating%20Chart/index.html">14. Seating Chart</a></li>
+          <li><a href="../Honeymoon%20%26%20Gifts/index.html">15. Honeymoon &amp; Gifts</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p><a href="../Hunain%20Hammad%201/index.html">Home (Hunain Hammad 1)</a> | <a href="pages/guide.html">Guide</a> &middot; Petal &amp; Promise &middot; <a href="#top">Back to top</a></p>
+    </div>
+  </footer>
+</body>
+</html>

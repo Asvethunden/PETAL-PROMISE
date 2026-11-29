@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" width="280" height="180" role="img" aria-label="Blush and ivory bridal color palette swatches">
+  <rect width="280" height="180" rx="14" fill="#FFF9F5"/>
+  <rect x="28" y="34" width="42" height="92" rx="10" fill="#FFF9F5" stroke="#554A45" stroke-width="1.6"/>
+  <rect x="74" y="34" width="42" height="92" rx="10" fill="#F3D7DF" stroke="#D49AA8" stroke-width="1.5"/>
+  <rect x="120" y="34" width="42" height="92" rx="10" fill="#D49AA8"/>
+  <rect x="166" y="34" width="42" height="92" rx="10" fill="#A3AC96"/>
+  <rect x="212" y="34" width="42" height="92" rx="10" fill="#554A45"/>
+  <text x="140" y="152" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#554A45">Blush · Rose · Sage · Mocha</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" width="280" height="180" role="img" aria-label="Garden pavilion venue with rose blooms">
+  <rect width="280" height="180" rx="14" fill="#FFF9F5"/>
+  <path d="M56 76 L140 28 L224 76 Z" fill="#F3D7DF" stroke="#554A45" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="74" y="76" width="12" height="72" fill="#FFF9F5" stroke="#554A45" stroke-width="1.8"/>
+  <rect x="194" y="76" width="12" height="72" fill="#FFF9F5" stroke="#554A45" stroke-width="1.8"/>
+  <path d="M110 148 V100 C110 84, 170 84, 170 100 V148 Z" fill="#EEF1EA" stroke="#A3AC96" stroke-width="2"/>
+  <line x1="42" y1="148" x2="238" y2="148" stroke="#554A45" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="68" cy="76" r="10" fill="#D49AA8"/>
+  <circle cx="212" cy="76" r="10" fill="#D49AA8"/>
+</svg>

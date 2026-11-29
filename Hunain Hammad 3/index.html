@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Petal &amp; Promise My Wedding Dashboard (Hunain Hammad 3) — track wedding countdown, checklist milestones, budget allocations, shortlisted vendors, and synced floral moodboard.">
+  <title>Petal &amp; Promise | Wedding Dashboard (Hunain Hammad 3)</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo-emblem.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/dashboard.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <div class="header-top-row">
+        <a class="brand" href="../Hunain%20Hammad%201/index.html" aria-label="Petal &amp; Promise Home">
+          <img src="images/logo-emblem.svg" alt="Petal &amp; Promise floral crest" width="40" height="40">
+          <span class="brand-text">
+            <span class="brand-title">Petal &amp; Promise</span>
+            <span class="brand-subtitle">Hunain Hammad 3 &middot; My Wedding Dashboard</span>
+          </span>
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="mobile-nav-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <span>Menu</span>
+        </button>
+      </div>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list nav-pipe-list">
+          <li><a class="nav-link" href="../Hunain%20Hammad%201/index.html">Home</a></li>
+          <li><a class="nav-link" href="../Hunain%20Hammad%202/index.html">Inspiration Gallery</a></li>
+          <li><a class="nav-link is-active" href="./index.html" aria-current="page">Dashboard</a></li>
+          <li><a class="nav-link" href="../Traditions/index.html">Traditions</a></li>
+          <li><a class="nav-link" href="../Vendors/index.html">Services</a></li>
+          <li><a class="nav-link" href="../Timeline%20%26%20Checklist/index.html">Events</a></li>
+          <li><a class="nav-link" href="../Budget%20Planning/index.html">Budget</a></li>
+          <li class="nav-dropdown-item">
+            <button
+              type="button"
+              class="nav-link nav-dropdown-trigger"
+              id="all-pages-toggle"
+              aria-expanded="false"
+              aria-controls="all-pages-panel"
+            >
+              All 15 Pages <span aria-hidden="true">&#9662;</span>
+            </button>
+            <div class="nav-mega-panel" id="all-pages-panel" hidden>
+              <div class="mega-panel-header">
+                <p class="mega-panel-title">All 15 Wedding Planner Pages</p>
+                <a class="text-link" href="pages/guide.html">Open Dashboard Guide</a>
+              </div>
+              <ol class="mega-page-grid">
+                <li><a href="../Hunain%20Hammad%201/index.html">1. Home (Hunain Hammad 1)</a></li>
+                <li><a href="../Hunain%20Hammad%202/index.html">2. Inspiration Gallery (Hunain Hammad 2)</a></li>
+                <li><a href="./index.html" aria-current="page">3. Dashboard (Hunain Hammad 3)</a></li>
+                <li><a href="../Budget%20Planning/index.html">4. Budget Planning</a></li>
+                <li><a href="../Traditions/index.html">5. Traditions</a></li>
+                <li><a href="../Venues/index.html">6. Venues</a></li>
+                <li><a href="../Guest%20List/index.html">7. Guest List</a></li>
+                <li><a href="../Timeline%20%26%20Checklist/index.html">8. Timeline &amp; Checklist</a></li>
+                <li><a href="../Vendors/index.html">9. Vendors (Services)</a></li>
+                <li><a href="../Catering%20%26%20Menu/index.html">10. Catering &amp; Menu</a></li>
+                <li><a href="../Floral%20%26%20Decor/index.html">11. Floral &amp; Decor</a></li>
+                <li><a href="../Attire%20%26%20Beauty/index.html">12. Attire &amp; Beauty</a></li>
+                <li><a href="../Invitations%20%26%20RSVP/index.html">13. Invitations &amp; RSVP</a></li>
+                <li><a href="../Photography%20%26%20Music/index.html">14. Photography &amp; Music</a></li>
+                <li><a href="../Seating%20Chart/index.html">15. Seating Chart &amp; Gifts</a></li>
+              </ol>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Overview -->
+    <section class="hero" id="dashboard-hero" aria-labelledby="dashboard-hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-frame">
+          <p class="eyebrow">Page 03 &middot; Planning Command Center</p>
+          <h1 id="dashboard-hero-heading">My Wedding Dashboard</h1>
+          <p class="hero-lead" id="hero-lead-copy">
+            Monitor your wedding countdown, checklist readiness, budget allocations, vendor shortlist, and saved moodboard from one synchronized workspace.
+          </p>
+
+          <div class="hero-status-pill" id="dashboard-status-pill" aria-live="polite">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="dashboard-status-text">Ready to sync your wedding plan &middot; 0% readiness.</span>
+          </div>
+
+          <div class="kpi-grid" aria-label="Wedding planning summary metrics">
+            <article class="kpi-card">
+              <span class="kpi-label">Countdown</span>
+              <strong class="kpi-value" id="kpi-countdown">--</strong>
+              <span class="kpi-sub" id="kpi-date-sub">Set wedding date</span>
+            </article>
+            <article class="kpi-card">
+              <span class="kpi-label">Overall Readiness</span>
+              <strong class="kpi-value" id="kpi-readiness">0%</strong>
+              <span class="kpi-sub" id="kpi-readiness-sub">0 of 5 core steps</span>
+            </article>
+            <article class="kpi-card">
+              <span class="kpi-label">Budget Committed</span>
+              <strong class="kpi-value" id="kpi-budget-committed">$0</strong>
+              <span class="kpi-sub" id="kpi-budget-sub">of $28,000 target</span>
+            </article>
+            <article class="kpi-card">
+              <span class="kpi-label">Saved Moodboard</span>
+              <strong class="kpi-value" id="kpi-moodboard-count">0</strong>
+              <span class="kpi-sub" id="kpi-moodboard-sub">Synced looks &amp; notes</span>
+            </article>
+          </div>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" id="load-sample-dashboard-btn">Load Sample Dashboard</button>
+            <a class="btn btn-secondary" href="#overview-hub">Edit Wedding Profile</a>
+            <button type="button" class="btn btn-outline" id="export-plan-btn">Export JSON Plan</button>
+            <button type="button" class="btn btn-ghost" id="print-dashboard-btn">Print Summary</button>
+            <button type="button" class="btn btn-ghost" id="clear-dashboard-btn">Reset Dashboard</button>
+          </div>
+
+          <div class="form-feedback" id="dashboard-global-feedback" role="status" aria-live="polite" hidden></div>
+        </div>
+
+        <figure class="hero-artwork">
+          <img
+            src="images/hero-dashboard.svg"
+            alt="Illustrated wedding planning dashboard showing readiness progress ring, budget allocation bars, milestone checkmarks, and floral palette swatches"
+            width="560"
+            height="400"
+          >
+          <figcaption class="artwork-caption">
+            Synchronized with Page 1 (Home) &amp; Page 2 (Inspiration Gallery) via localStorage
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="divider-wrap" aria-hidden="true">
+      <img src="images/floral-divider.svg" alt="" width="600" height="48">
+    </div>
+
+    <!-- Section 1: Wedding Profile Overview & Readiness Breakdown -->
+    <section class="section section-tinted" id="overview-hub" aria-labelledby="overview-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Couple Profile &amp; Readiness</p>
+          <h2 id="overview-heading">Celebration overview &amp; readiness pulse</h2>
+          <p class="section-subtitle">
+            Updates here save directly to <code>petalPromiseHomepage</code> so your Home page and Inspiration Gallery stay synchronized.
+          </p>
+        </div>
+
+        <div class="two-col-grid">
+          <!-- Wedding Profile Card + Inline Editor -->
+          <article class="surface-card" aria-labelledby="profile-card-heading">
+            <div class="card-header-row">
+              <div>
+                <p class="eyebrow">Synced Profile</p>
+                <h3 id="profile-card-heading">Wedding details</h3>
+              </div>
+              <button
+                type="button"
+                class="btn btn-secondary btn-sm"
+                id="toggle-profile-edit-btn"
+                aria-expanded="false"
+                aria-controls="quick-profile-form"
+              >
+                Edit Profile
+              </button>
+            </div>
+
+            <div id="profile-readonly-view">
+              <dl class="summary-list">
+                <div class="summary-item">
+                  <dt>Couple Names</dt>
+                  <dd id="dash-couple">Not configured yet</dd>
+                </div>
+                <div class="summary-item">
+                  <dt>Wedding Date</dt>
+                  <dd id="dash-date">Choose a target date</dd>
+                </div>
+                <div class="summary-item">
+                  <dt>City &amp; Aesthetic</dt>
+                  <dd id="dash-location">&mdash;</dd>
+                </div>
+                <div class="summary-item">
+                  <dt>Guests &amp; Target Budget</dt>
+                  <dd id="dash-budget">&mdash;</dd>
+                </div>
+                <div class="summary-item">
+                  <dt>Per-Guest Benchmark</dt>
+                  <dd id="dash-per-guest">&mdash;</dd>
+                </div>
+              </dl>
+
+              <div class="priority-wrap">
+                <h4>Top Focus Areas</h4>
+                <ul class="pill-list" id="dash-priorities-list">
+                  <li class="pill-empty">No focus areas selected yet.</li>
+                </ul>
+              </div>
+
+              <div class="notes-callouts">
+                <h4>Celebration Notes</h4>
+                <p id="dash-notes">Click "Edit Profile" or "Load Sample Dashboard" to preview your wedding vision here.</p>
+              </div>
+            </div>
+
+            <form id="quick-profile-form" class="inline-edit-form" hidden novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="dash-couple-input">Couple names <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input type="text" id="dash-couple-input" name="coupleNames" placeholder="e.g., Amina &amp; Zain" required aria-describedby="dash-couple-error">
+                  <p class="field-error" id="dash-couple-error" role="alert" hidden></p>
+                </div>
+                <div class="form-field">
+                  <label for="dash-date-input">Target date <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input type="date" id="dash-date-input" name="weddingDate" required aria-describedby="dash-date-error">
+                  <p class="field-error" id="dash-date-error" role="alert" hidden></p>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="dash-city-input">Celebration city <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input type="text" id="dash-city-input" name="city" placeholder="e.g., Lahore" required aria-describedby="dash-city-error">
+                  <p class="field-error" id="dash-city-error" role="alert" hidden></p>
+                </div>
+                <div class="form-field">
+                  <label for="dash-theme-input">Floral aesthetic <span class="required-mark" aria-hidden="true">*</span></label>
+                  <select id="dash-theme-input" name="themeStyle" required aria-describedby="dash-theme-error">
+                    <option value="">Choose a theme...</option>
+                    <option value="garden-romantic">Garden Romantic (Blush &amp; Sage)</option>
+                    <option value="classic-ivory">Classic Ivory &amp; Rose</option>
+                    <option value="heritage-cultural">Heritage Cultural Celebration</option>
+                    <option value="intimate-sage">Intimate Courtyard Sage</option>
+                  </select>
+                  <p class="field-error" id="dash-theme-error" role="alert" hidden></p>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="dash-guests-input">Estimated guests <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input type="number" id="dash-guests-input" name="guestEstimate" min="10" max="2000" step="1" placeholder="180" required aria-describedby="dash-guests-error">
+                  <p class="field-error" id="dash-guests-error" role="alert" hidden></p>
+                </div>
+                <div class="form-field">
+                  <label for="dash-budget-input">Estimated budget (USD) <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input type="number" id="dash-budget-input" name="estimatedBudget" min="500" max="5000000" step="100" placeholder="28000" required aria-describedby="dash-budget-error">
+                  <p class="field-error" id="dash-budget-error" role="alert" hidden></p>
+                </div>
+              </div>
+
+              <fieldset class="checkbox-fieldset">
+                <legend>Top focus areas <span class="required-mark" aria-hidden="true">*</span></legend>
+                <div class="checkbox-grid">
+                  <label class="checkbox-card"><input type="checkbox" name="dashPriorities" value="budget-planning"><span>Budget Planning</span></label>
+                  <label class="checkbox-card"><input type="checkbox" name="dashPriorities" value="traditions"><span>Traditions &amp; Rituals</span></label>
+                  <label class="checkbox-card"><input type="checkbox" name="dashPriorities" value="venues"><span>Venues &amp; Spaces</span></label>
+                  <label class="checkbox-card"><input type="checkbox" name="dashPriorities" value="guest-list"><span>Guest List &amp; RSVPs</span></label>
+                  <label class="checkbox-card"><input type="checkbox" name="dashPriorities" value="floral-decor"><span>Floral &amp; Decor</span></label>
+                  <label class="checkbox-card"><input type="checkbox" name="dashPriorities" value="catering-menu"><span>Catering &amp; Menu</span></label>
+                </div>
+                <p class="field-error" id="dash-priorities-error" role="alert" hidden></p>
+              </fieldset>
+
+              <div class="form-field">
+                <div class="field-label-row">
+                  <label for="dash-notes-input">Celebration notes</label>
+                  <span class="char-counter" id="dash-notes-counter" aria-live="polite">0 / 300</span>
+                </div>
+                <textarea id="dash-notes-input" name="notes" rows="3" maxlength="300" placeholder="e.g., Afternoon garden nikah followed by a candlelight courtyard dinner." aria-describedby="dash-notes-error"></textarea>
+                <p class="field-error" id="dash-notes-error" role="alert" hidden></p>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Save Profile Changes</button>
+                <button type="button" class="btn btn-ghost" id="cancel-profile-edit-btn">Cancel</button>
+              </div>
+              <div class="form-feedback" id="profile-edit-feedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </article>
+
+          <!-- Readiness & Pillar Progress -->
+          <article class="surface-card" aria-labelledby="readiness-heading">
+            <div class="card-header-row">
+              <div>
+                <p class="eyebrow">Planning Health</p>
+                <h3 id="readiness-heading">Readiness across 4 pillars</h3>
+              </div>
+              <span class="status-badge" id="readiness-stage-badge">Getting Started</span>
+            </div>
+
+            <div class="readiness-overall-box">
+              <div class="subsection-header-row">
+                <strong>Overall Wedding Readiness</strong>
+                <span class="progress-percent-text" id="overall-readiness-label">0%</span>
+              </div>
+              <div class="progress-track progress-track-lg" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-labelledby="overall-readiness-label" id="overall-readiness-bar">
+                <div class="progress-fill" id="overall-readiness-fill" style="width: 0%;"></div>
+              </div>
+              <p class="field-hint" id="readiness-advice">Complete your profile, check off core milestones, log budget categories, and save inspiration looks to raise your readiness score.</p>
+            </div>
+
+            <ul class="pillar-meters" aria-label="Pillar progress breakdown">
+              <li class="meter-row">
+                <div class="meter-label-row">
+                  <span>1. Couple Profile &amp; Vision</span>
+                  <span id="meter-profile-val">0%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" id="meter-profile-fill" style="width: 0%;"></div></div>
+              </li>
+              <li class="meter-row">
+                <div class="meter-label-row">
+                  <span>2. Checklist &amp; Milestones</span>
+                  <span id="meter-tasks-val">0%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" id="meter-tasks-fill" style="width: 0%;"></div></div>
+              </li>
+              <li class="meter-row">
+                <div class="meter-label-row">
+                  <span>3. Budget &amp; Vendor Readiness</span>
+                  <span id="meter-budget-val">0%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" id="meter-budget-fill" style="width: 0%;"></div></div>
+              </li>
+              <li class="meter-row">
+                <div class="meter-label-row">
+                  <span>4. Curated Moodboard</span>
+                  <span id="meter-moodboard-val">0%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" id="meter-moodboard-fill" style="width: 0%;"></div></div>
+              </li>
+            </ul>
+
+            <div class="next-actions-box">
+              <h4>Recommended Next Steps</h4>
+              <ul class="recommended-list" id="recommended-steps-list"></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Checklist & Milestone Task Manager -->
+    <section class="section" id="milestones-hub" aria-labelledby="milestones-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Milestones &amp; Action Items</p>
+          <h2 id="milestones-heading">Checklist &amp; custom task tracker</h2>
+          <p class="section-subtitle">
+            Your 5 core steps sync directly with Page 1 (<code>petalPromiseChecklist</code>). Add detailed timeline tasks below to stay ahead every month.
+          </p>
+        </div>
+
+        <div class="two-col-grid">
+          <!-- Synced Core 5-Step Checklist + Add Task Form -->
+          <div class="stack-col">
+            <article class="surface-card" aria-labelledby="core-checklist-heading">
+              <div class="subsection-header-row">
+                <div>
+                  <p class="eyebrow">Synced with Home</p>
+                  <h3 id="core-checklist-heading">Core 5-step checklist</h3>
+                </div>
+                <span class="checklist-count" id="core-checklist-label">0 of 5 complete (0%)</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-labelledby="core-checklist-label" id="core-checklist-progressbar">
+                <div class="progress-fill" id="core-checklist-fill" style="width: 0%;"></div>
+              </div>
+              <ul class="checklist-items" id="core-checklist-items">
+                <li><label class="checklist-row"><input type="checkbox" name="coreChecklist" value="set-budget"><span>Set target wedding budget</span></label></li>
+                <li><label class="checklist-row"><input type="checkbox" name="coreChecklist" value="pick-traditions"><span>Outline ceremony traditions</span></label></li>
+                <li><label class="checklist-row"><input type="checkbox" name="coreChecklist" value="shortlist-venues"><span>Shortlist 3 wedding venues</span></label></li>
+                <li><label class="checklist-row"><input type="checkbox" name="coreChecklist" value="save-florals"><span>Save floral decor inspiration</span></label></li>
+                <li><label class="checklist-row"><input type="checkbox" name="coreChecklist" value="draft-guests"><span>Draft initial guest list</span></label></li>
+              </ul>
+            </article>
+
+            <article class="surface-card" aria-labelledby="add-task-heading">
+              <p class="eyebrow">New Action Item</p>
+              <h3 id="add-task-heading">Add a planning task</h3>
+              <form id="task-form" novalidate>
+                <div class="form-field">
+                  <label for="task-title-input">Task title <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input type="text" id="task-title-input" name="taskTitle" placeholder="e.g., Confirm botanical arch measurements with florist" required aria-describedby="task-title-error">
+                  <p class="field-error" id="task-title-error" role="alert" hidden></p>
+                </div>
+                <div class="form-row">
+                  <div class="form-field">
+                    <label for="task-category-input">Category <span class="required-mark" aria-hidden="true">*</span></label>
+                    <select id="task-category-input" name="taskCategory" required aria-describedby="task-category-error">
+                      <option value="">Choose category...</option>
+                      <option value="venues">Venues</option>
+                      <option value="budget">Budget</option>
+                      <option value="traditions">Traditions</option>
+                      <option value="florals">Florals &amp; Decor</option>
+                      <option value="guests">Guests &amp; RSVPs</option>
+                      <option value="vendors">Vendors</option>
+                    </select>
+                    <p class="field-error" id="task-category-error" role="alert" hidden></p>
+                  </div>
+                  <div class="form-field">
+                    <label for="task-timeframe-input">Target timeframe <span class="required-mark" aria-hidden="true">*</span></label>
+                    <select id="task-timeframe-input" name="taskTimeframe" required aria-describedby="task-timeframe-error">
+                      <option value="">Choose timeframe...</option>
+                      <option value="9-12 Months Out">9&ndash;12 Months Out</option>
+                      <option value="6-8 Months Out">6&ndash;8 Months Out</option>
+                      <option value="3-5 Months Out">3&ndash;5 Months Out</option>
+                      <option value="1-2 Months Out">1&ndash;2 Months Out</option>
+                      <option value="Wedding Week">Wedding Week</option>
+                    </select>
+                    <p class="field-error" id="task-timeframe-error" role="alert" hidden></p>
+                  </div>
+                </div>
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary">Add Task</button>
+                  <button type="button" class="btn btn-ghost" id="reset-task-form-btn">Clear</button>
+                </div>
+                <div class="form-feedback" id="task-form-feedback" role="status" aria-live="polite" hidden></div>
+              </form>
+            </article>
+          </div>
+
+          <!-- Filterable Task List -->
+          <article class="surface-card" aria-labelledby="task-board-heading">
+            <div class="card-header-row">
+              <div>
+                <p class="eyebrow">Action Board</p>
+                <h3 id="task-board-heading">Wedding milestone tasks (<span id="custom-task-count">0</span>)</h3>
+              </div>
+              <span class="checklist-count" id="task-board-summary">0 completed</span>
+            </div>
+
+            <div class="filter-bar-compact">
+              <div class="filter-chips" role="group" aria-label="Filter tasks by status">
+                <button type="button" class="filter-chip is-selected" data-task-status="all" aria-pressed="true">All</button>
+                <button type="button" class="filter-chip" data-task-status="pending" aria-pressed="false">Upcoming</button>
+                <button type="button" class="filter-chip" data-task-status="done" aria-pressed="false">Completed</button>
+              </div>
+              <div class="task-category-filter-wrap">
+                <label class="visually-hidden" for="task-category-filter">Filter tasks by category</label>
+                <select id="task-category-filter" class="compact-select">
+                  <option value="all">All Categories</option>
+                  <option value="venues">Venues</option>
+                  <option value="budget">Budget</option>
+                  <option value="traditions">Traditions</option>
+                  <option value="florals">Florals &amp; Decor</option>
+                  <option value="guests">Guests &amp; RSVPs</option>
+                  <option value="vendors">Vendors</option>
+                </select>
+              </div>
+            </div>
+
+            <p class="directory-count" id="task-filter-status" aria-live="polite" style="text-align: left; margin-bottom: 0.75rem;">Showing 0 tasks.</p>
+
+            <ul class="task-list" id="dashboard-task-list"></ul>
+
+            <div class="directory-empty" id="task-empty-state" hidden>
+              <p>No tasks match your current filter.</p>
+              <button type="button" class="btn btn-secondary btn-sm" id="reset-task-filters-btn">Show All Tasks</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Budget Pulse & Vendor Bookings -->
+    <section class="section section-tinted" id="budget-vendors-hub" aria-labelledby="budget-vendors-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Budget &amp; Bookings</p>
+          <h2 id="budget-vendors-heading">Budget pulse &amp; vendor shortlist</h2>
+          <p class="section-subtitle">
+            Track spending across core wedding categories against your target budget and keep venue and vendor statuses organized.
+          </p>
+        </div>
+
+        <div class="two-col-grid">
+          <!-- Budget Allocation & Expense Pulse -->
+          <article class="surface-card" aria-labelledby="budget-pulse-heading">
+            <div class="card-header-row">
+              <div>
+                <p class="eyebrow">Financial Snapshot</p>
+                <h3 id="budget-pulse-heading">Category budget pulse</h3>
+              </div>
+              <a class="text-link" href="../Budget%20Planning/index.html">Open Full Budget Page &rarr;</a>
+            </div>
+
+            <div class="budget-summary-strip">
+              <div>
+                <span class="mini-label">Target Budget</span>
+                <strong id="budget-target-display">$28,000</strong>
+              </div>
+              <div>
+                <span class="mini-label">Logged / Committed</span>
+                <strong id="budget-spent-display">$0</strong>
+              </div>
+              <div>
+                <span class="mini-label">Remaining</span>
+                <strong id="budget-remaining-display">$28,000</strong>
+              </div>
+            </div>
+
+            <div class="progress-track progress-track-lg" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Budget utilization" id="budget-utilization-bar">
+              <div class="progress-fill" id="budget-utilization-fill" style="width: 0%;"></div>
+            </div>
+            <p class="field-hint" id="budget-status-caption" style="margin-bottom: 1rem;">0% of target budget committed across 6 categories.</p>
+
+            <ul class="budget-category-list" id="budget-category-list"></ul>
+
+            <form id="budget-update-form" class="compact-inline-form" novalidate>
+              <h4 style="margin: 0 0 0.65rem; font-size: 0.98rem;">Log or adjust category spend</h4>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="budget-category-select">Category <span class="required-mark" aria-hidden="true">*</span></label>
+                  <select id="budget-category-select" required aria-describedby="budget-category-error">
+                    <option value="venue-catering">Venue &amp; Catering</option>
+                    <option value="floral-decor">Floral &amp; Decor</option>
+                    <option value="attire-beauty">Attire &amp; Beauty</option>
+                    <option value="photo-music">Photography &amp; Music</option>
+                    <option value="traditions-invites">Traditions &amp; Stationery</option>
+                    <option value="contingency">Reserve &amp; Gifts</option>
+                  </select>
+                  <p class="field-error" id="budget-category-error" role="alert" hidden></p>
+                </div>
+                <div class="form-field">
+                  <label for="budget-amount-input">Committed amount (USD) <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input type="number" id="budget-amount-input" min="0" max="5000000" step="50" placeholder="e.g., 4500" required aria-describedby="budget-amount-error">
+                  <p class="field-error" id="budget-amount-error" role="alert" hidden></p>
+                </div>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-sm">Update Category Spend</button>
+              </div>
+              <div class="form-feedback" id="budget-form-feedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </article>
+
+          <!-- Vendor & Venue Shortlist -->
+          <article class="surface-card" aria-labelledby="vendor-shortlist-heading">
+            <div class="card-header-row">
+              <div>
+                <p class="eyebrow">Venues &amp; Services</p>
+                <h3 id="vendor-shortlist-heading">Vendor &amp; venue tracker (<span id="vendor-count">0</span>)</h3>
+              </div>
+              <a class="text-link" href="../Vendors/index.html">Browse Vendors &rarr;</a>
+            </div>
+
+            <ul class="vendor-list" id="dashboard-vendor-list"></ul>
+
+            <form id="vendor-form" class="compact-inline-form" novalidate>
+              <h4 style="margin: 0 0 0.65rem; font-size: 0.98rem;">Add shortlisted vendor or venue</h4>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="vendor-name-input">Vendor / Venue name <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input type="text" id="vendor-name-input" placeholder="e.g., Rosewater Glasshouse" required aria-describedby="vendor-name-error">
+                  <p class="field-error" id="vendor-name-error" role="alert" hidden></p>
+                </div>
+                <div class="form-field">
+                  <label for="vendor-role-input">Service type <span class="required-mark" aria-hidden="true">*</span></label>
+                  <select id="vendor-role-input" required aria-describedby="vendor-role-error">
+                    <option value="">Choose service...</option>
+                    <option value="Venue">Venue</option>
+                    <option value="Florist &amp; Decor">Florist &amp; Decor</option>
+                    <option value="Catering">Catering</option>
+                    <option value="Photography">Photography</option>
+                    <option value="Attire &amp; Styling">Attire &amp; Styling</option>
+                    <option value="Music &amp; Entertainment">Music &amp; Entertainment</option>
+                  </select>
+                  <p class="field-error" id="vendor-role-error" role="alert" hidden></p>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="vendor-status-input">Booking status</label>
+                  <select id="vendor-status-input">
+                    <option value="Researching">Researching</option>
+                    <option value="Shortlisted">Shortlisted</option>
+                    <option value="Booked">Booked</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="vendor-quote-input">Quoted cost (USD, optional)</label>
+                  <input type="number" id="vendor-quote-input" min="0" max="5000000" step="50" placeholder="e.g., 3200" aria-describedby="vendor-quote-error">
+                  <p class="field-error" id="vendor-quote-error" role="alert" hidden></p>
+                </div>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-sm">Add to Shortlist</button>
+              </div>
+              <div class="form-feedback" id="vendor-form-feedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Synced Moodboard Preview -->
+    <section class="section" id="moodboard-sync" aria-labelledby="moodboard-sync-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Page 1 &amp; Page 2 Sync</p>
+          <h2 id="moodboard-sync-heading">Your saved floral moodboard</h2>
+          <p class="section-subtitle">
+            Every look saved on Home (<code>petalPromiseGallery</code>) or Inspiration Gallery (<code>petalPromiseGalleryPage2</code>) appears here automatically.
+          </p>
+        </div>
+
+        <div class="surface-card">
+          <div class="card-header-row">
+            <div>
+              <h3 style="margin: 0 0 0.25rem;">Palette harmony &amp; saved looks (<span id="sync-moodboard-count">0</span>)</h3>
+              <p class="field-hint" id="sync-moodboard-subtitle">0 curated looks &middot; 0 custom inspiration notes</p>
+            </div>
+            <div class="form-actions" style="margin-top: 0;">
+              <a class="btn btn-secondary btn-sm" href="../Hunain%20Hammad%202/index.html">Curate More in Gallery &rarr;</a>
+            </div>
+          </div>
+
+          <div class="harmony-strip" id="dash-harmony-strip" aria-live="polite"></div>
+
+          <div class="synced-looks-grid" id="synced-looks-grid"></div>
+
+          <div class="directory-empty" id="moodboard-empty-state" hidden>
+            <p>No inspiration looks saved yet. Visit Inspiration Gallery or load the sample dashboard to preview curated florals.</p>
+            <a class="btn btn-primary btn-sm" href="../Hunain%20Hammad%202/index.html">Explore Inspiration Gallery</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: 15-Page Directory Hub -->
+    <section class="section section-tinted" id="planner-hub" aria-labelledby="directory-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">All 15 Sections</p>
+          <h2 id="directory-heading">Jump to any Petal &amp; Promise planner page</h2>
+          <p class="section-subtitle">
+            Filter by planning stage or search by keyword to jump straight to the tool you need next.
+          </p>
+        </div>
+
+        <div class="directory-controls">
+          <div class="directory-filters" role="group" aria-label="Filter planner pages by stage">
+            <button type="button" class="filter-chip is-selected" data-dir-filter="all" aria-pressed="true">All 15 Pages</button>
+            <button type="button" class="filter-chip" data-dir-filter="foundations" aria-pressed="false">Foundations</button>
+            <button type="button" class="filter-chip" data-dir-filter="ceremony" aria-pressed="false">Ceremony &amp; Style</button>
+            <button type="button" class="filter-chip" data-dir-filter="logistics" aria-pressed="false">Guests &amp; Logistics</button>
+            <button type="button" class="filter-chip" data-dir-filter="day-of" aria-pressed="false">Reception &amp; Beyond</button>
+          </div>
+
+          <div class="directory-search-wrap">
+            <label class="visually-hidden" for="directory-search">Search 15 planner pages</label>
+            <input
+              type="search"
+              id="directory-search"
+              class="directory-search-input"
+              placeholder="Search pages (e.g., traditions, seating, floral)..."
+              autocomplete="off"
+            >
+          </div>
+        </div>
+
+        <p class="directory-count" id="directory-filter-status" aria-live="polite">Showing 15 of 15 planner pages.</p>
+
+        <ol class="directory-grid" id="directory-grid">
+          <li class="directory-card" data-category="foundations">
+            <span class="page-number">01</span>
+            <h3>Home (Hunain Hammad 1)</h3>
+            <p>Wireframe hub, quick profile intake, floral showcase, and 15-page directory.</p>
+            <a href="../Hunain%20Hammad%201/index.html">Open Home &rarr;</a>
+          </li>
+          <li class="directory-card" data-category="ceremony">
+            <span class="page-number">02</span>
+            <h3>Inspiration Gallery (Hunain Hammad 2)</h3>
+            <p>Filter 12 curated wedding looks by tone and save custom moodboard notes.</p>
+            <a href="../Hunain%20Hammad%202/index.html">Open Inspiration Gallery &rarr;</a>
+          </li>
+          <li class="directory-card is-current" data-category="foundations">
+            <span class="page-number">03</span>
+            <h3>My Wedding Dashboard (Hunain Hammad 3)</h3>
+            <p>Command center for countdown, readiness score, milestones, budget pulse, and vendors.</p>
+            <a href="./index.html" aria-current="page">Current Page</a>
+          </li>
+          <li class="directory-card" data-category="foundations">
+            <span class="page-number">04</span>
+            <h3>Budget Planning</h3>
+            <p>Track deposits, category allocations, and per-guest financial targets.</p>
+            <a href="../Budget%20Planning/index.html">Open Budget Planning &rarr;</a>
+          </li>
+          <li class="directory-card" data-category="ceremony">
+            <span class="page-number">05</span>
+            <h3>Traditions</h3>
+            <p>Document cultural rituals, family blessings, and ceremonial sequences.</p>
+            <a href="../Traditions/index.html">Open Traditions &rarr;</a>
+          </li>
+          <li class="directory-card" data-category="foundations">
+            <span class="page-number">06</span>
+            <h3>Venues</h3>
+            <p>Shortlist gardens, banquet halls, and seasonal ceremony spaces.</p>
+            <a href="../Venues/index.html">Open Venues &rarr;</a>
+          </li>
+          <li class="directory-card" data-category="logistics">
+            <span class="page-number">07</span>
+            <h3>Guest List</h3>
+            <p>Organize households, family sides, and dietary preferences.</p>
+            <a href="../Guest%20List/index.html">Open Guest List &rarr;</a>
+          </li>
+          <li class="directory-card" data-category="foundations">
+            <span class="page-number">08</span>
+            <h3>Timeline &amp; Checklist (Events)</h3>
+            <p>Follow 12-month milestones and weekly countdown tasks.</p>
+            <a href="../Timeline%20%26%20Checklist/index.html">Open Events &amp; Timeline &rarr;</a>
+          </li>
+          <li class="directory-card" data-category="logistics">
+            <span class="page-number">09</span>
+            <h3>Vendors (Services)</h3>
+            <p>Compare florists, bakers, planners, and contract schedules.</p>
+            <a href="../Vendors/index.html">Open Services &rarr;</a>
+          </li>
+          <li class="directory-card" data-category="day-of">
+            <span class="page-number">10</span>
+            <h3>Catering &amp; Menu</h3>
+            <p>Plan tasting courses, beverage pairings, and dessert bars.</p>
+            <a href="../Catering%20%26%20Menu/index.html">Open Catering &rarr;</a>
+          </li>
+          <li class="directory-card" data-category="ceremony">
+            <span class="page-number">11</span>
+            <h3>Floral &amp; Decor</h3>
+            <p>Curate bouquets, arch arrangements, linens, and candlelight.</p>
+            <a href="../Floral%20%26%20Decor/index.html">Open Floral &amp; Decor &rarr;</a>
+          </li>
+          <li class="directory-card" data-category="ceremony">
+            <span class="page-number">12</span>
+            <h3>Attire &amp; Beauty</h3>
+            <p>Schedule fittings, jewelry pairings, and bridal party styling.</p>
+            <a href="../Attire%20%26%20Beauty/index.html">Open Attire &amp; Beauty &rarr;</a>
+          </li>
+          <li class="directory-card" data-category="logistics">
+            <span class="page-number">13</span>
+            <h3>Invitations &amp; RSVP</h3>
+            <p>Coordinate stationery suites, save-the-dates, and meal RSVPs.</p>
+            <a href="../Invitations%20%26%20RSVP/index.html">Open Invitations &amp; RSVP &rarr;</a>
+          </li>
+          <li class="directory-card" data-category="ceremony">
+            <span class="page-number">14</span>
+            <h3>Photography &amp; Music</h3>
+            <p>Build must-capture photo lists and ceremony playlists.</p>
+            <a href="../Photography%20%26%20Music/index.html">Open Photo &amp; Music &rarr;</a>
+          </li>
+          <li class="directory-card" data-category="day-of">
+            <span class="page-number">15</span>
+            <h3>Seating Chart &amp; Gifts</h3>
+            <p>Arrange reception tables, registry items, and honeymoon plans.</p>
+            <a href="../Seating%20Chart/index.html">Open Seating Chart &rarr;</a>
+          </li>
+        </ol>
+
+        <div class="directory-empty" id="directory-empty" hidden>
+          <p>No planner pages match your current filter and search keyword.</p>
+          <button type="button" class="btn btn-secondary" id="reset-directory-btn">Reset Directory Filters</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-brand-row">
+          <img src="images/logo-emblem.svg" alt="" width="36" height="36" aria-hidden="true">
+          <div>
+            <p class="footer-title">Petal &amp; Promise</p>
+            <p class="footer-tagline">Hunain Hammad 3 &middot; My Wedding Dashboard</p>
+          </div>
+        </div>
+        <p class="footer-note">
+          Built with pure HTML5, CSS3, and vanilla JavaScript in the Petal &amp; Promise palette (Ivory, Blush, Rose, Sage, Mocha). Illustrative data only.
+        </p>
+        <p class="footer-wireframe-links">
+          <a href="pages/guide.html#workflow">Dashboard Guide</a>
+          <span aria-hidden="true"> | </span>
+          <a href="pages/guide.html#sitemap">All 15 Pages</a>
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer primary links">
+        <h3>Key Pages</h3>
+        <ul>
+          <li><a href="../Hunain%20Hammad%201/index.html">1. Home (Hunain Hammad 1)</a></li>
+          <li><a href="../Hunain%20Hammad%202/index.html">2. Inspiration Gallery (Hunain Hammad 2)</a></li>
+          <li><a href="./index.html">3. Dashboard (Hunain Hammad 3)</a></li>
+          <li><a href="../Budget%20Planning/index.html">Budget Planning</a></li>
+          <li><a href="../Traditions/index.html">Traditions</a></li>
+          <li><a href="pages/guide.html">Dashboard Guide</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-nav" aria-label="Footer sibling modules">
+        <h3>Related Modules</h3>
+        <ul>
+          <li><a href="../Venues/index.html">Venues</a></li>
+          <li><a href="../Vendors/index.html">Vendors (Services)</a></li>
+          <li><a href="../Timeline%20%26%20Checklist/index.html">Timeline &amp; Checklist</a></li>
+          <li><a href="../Guest%20List/index.html">Guest List</a></li>
+          <li><a href="../Floral%20%26%20Decor/index.html">Floral &amp; Decor</a></li>
+          <li><a href="../Honeymoon%20%26%20Gifts/index.html">Honeymoon &amp; Gifts</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p><a href="../Hunain%20Hammad%201/index.html">Home (Hunain Hammad 1)</a> | <a href="../Hunain%20Hammad%202/index.html">Gallery (Hunain Hammad 2)</a> | <a href="pages/guide.html">Guide</a> &middot; Petal &amp; Promise &middot; <a href="#top">Back to top</a></p>
+    </div>
+  </footer>
+</body>
+</html>

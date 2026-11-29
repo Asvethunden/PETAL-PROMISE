@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" width="280" height="180" role="img" aria-label="Sunlit botanical glasshouse conservatory">
+  <rect width="280" height="180" rx="14" fill="#FAF0F3"/>
+  <path d="M48 148 V78 L140 30 L232 78 V148 Z" fill="#FFF9F5" stroke="#554A45" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="140" y1="30" x2="140" y2="148" stroke="#A3AC96" stroke-width="1.6"/>
+  <line x1="94" y1="54" x2="94" y2="148" stroke="#A3AC96" stroke-width="1.4"/>
+  <line x1="186" y1="54" x2="186" y2="148" stroke="#A3AC96" stroke-width="1.4"/>
+  <line x1="48" y1="98" x2="232" y2="98" stroke="#A3AC96" stroke-width="1.4"/>
+  <ellipse cx="82" cy="134" rx="16" ry="9" fill="#A3AC96"/>
+  <ellipse cx="198" cy="134" rx="16" ry="9" fill="#A3AC96"/>
+  <circle cx="140" cy="128" r="14" fill="#F3D7DF" stroke="#D49AA8" stroke-width="1.6"/>
+</svg>
