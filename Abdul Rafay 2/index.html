@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wedding Packages | Petal &amp; Promise</title>
+  <meta name="description" content="Compare Essential PKR 250,000, Classic PKR 500,000, and Premium PKR 900,000 illustrative wedding packages in the Petal &amp; Promise planner.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="packages">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-crest" src="images/floral-crest.svg" alt="Petal and Promise floral crest emblem" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-title">Petal &amp; Promise</span>
+          <span class="brand-subtitle">Wedding Packages Planner</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        Menu
+      </button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../Abdul%20Rafay%201/index.html">&larr; Wedding Events</a></li>
+          <li><a class="nav-link" href="index.html" aria-current="page">Packages</a></li>
+          <li><a class="nav-link" href="pages/package-inclusions.html">Inclusions Guide</a></li>
+          <li><a class="nav-link nav-link-next" href="../Abdul%20Rafay%203/index.html">Next: Abdul Rafay 3 &rarr;</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Module 2 &middot; Package Comparison</span>
+          <h1 id="hero-title">Compare &amp; Select Your Wedding Package</h1>
+          <p class="hero-lead">
+            Review our Essential (PKR 250,000), Classic (PKR 500,000), and Premium (PKR 900,000) sample
+            packages. All quoted figures are illustrative estimates only; select your preferred tier and
+            save it locally before continuing to Abdul Rafay 3.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#package-selector">Choose &amp; Save Package</a>
+            <a class="btn btn-secondary" href="pages/package-inclusions.html">View Inclusions Guide</a>
+            <span class="status-pill" id="hero-package-pill" aria-live="polite">No package selected</span>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Petal and Promise package storage overview">
+          <img class="hero-crest" src="images/floral-crest.svg" alt="Petal and Promise ivory, blush, and sage wedding crest" width="92" height="92">
+          <p class="hero-note">
+            Your selection is saved in browser <code>localStorage</code> under the <code>package</code> key
+            using illustrative prices only.
+          </p>
+          <div class="context-banner" id="events-context-banner" aria-live="polite">
+            Checking saved ceremonies from <code>localStorage.events</code>&hellip;
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="package-cards" aria-labelledby="cards-heading">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="cards-heading">Sample Wedding Packages</h2>
+          <p>Compare three curated tiers below. Prices are illustrative starting estimates in Pakistani Rupees (PKR).</p>
+          <img class="floral-divider" src="images/floral-divider.svg" alt="" aria-hidden="true" width="360" height="36">
+        </div>
+
+        <div class="cards-grid">
+          <article class="package-card" data-package-card="Essential">
+            <div class="package-card-top">
+              <img class="package-card-icon" src="images/essential-bouquet.svg" alt="Essential package single blush rosebud and sage sprig icon" width="68" height="68">
+              <div>
+                <span class="package-badge package-badge--sage">Intimate Elegance</span>
+                <h3>Essential</h3>
+              </div>
+            </div>
+            <div class="package-price-block">
+              <span class="package-price">PKR 250,000</span>
+              <span class="illustrative-label">Illustrative sample price &middot; Starting estimate</span>
+            </div>
+            <p>
+              Thoughtfully tailored for intimate Nikkah ceremonies or single-day family gatherings with soft
+              ivory-and-sage styling.
+            </p>
+            <ul class="package-features">
+              <li>Up to 120 guests (illustrative capacity)</li>
+              <li>Single ceremony coordination &amp; floor plan</li>
+              <li>Ivory &amp; blush floral backdrop with couple seating</li>
+              <li>4 hours candid &amp; family portrait photography</li>
+              <li>Digital save-the-date &amp; welcome easel sign</li>
+            </ul>
+            <button
+              type="button"
+              class="card-select-btn"
+              data-package-select="Essential"
+              aria-pressed="false"
+            >
+              Select Essential
+            </button>
+          </article>
+
+          <article class="package-card package-card--featured" data-package-card="Classic">
+            <div class="package-card-top">
+              <img class="package-card-icon" src="images/classic-garland.svg" alt="Classic package blush rose trio and sage garland icon" width="68" height="68">
+              <div>
+                <span class="package-badge">Most Popular Sample</span>
+                <h3>Classic</h3>
+              </div>
+            </div>
+            <div class="package-price-block">
+              <span class="package-price">PKR 500,000</span>
+              <span class="illustrative-label">Illustrative sample price &middot; Starting estimate</span>
+            </div>
+            <p>
+              Balanced coverage across two celebrations (such as Mehndi &amp; Nikkah or Baraat &amp; Walima) with
+              custom floral tablescapes.
+            </p>
+            <ul class="package-features">
+              <li>Up to 300 guests (illustrative capacity)</li>
+              <li>Two-event planning lead &amp; vendor timeline</li>
+              <li>Custom stage florals, aisle petals &amp; centerpieces</li>
+              <li>Full-day photo + highlight reel coverage</li>
+              <li>Printed stationery suite &amp; guest welcome desk</li>
+            </ul>
+            <button
+              type="button"
+              class="card-select-btn"
+              data-package-select="Classic"
+              aria-pressed="false"
+            >
+              Select Classic
+            </button>
+          </article>
+
+          <article class="package-card" data-package-card="Premium">
+            <div class="package-card-top">
+              <img class="package-card-icon" src="images/premium-arch.svg" alt="Premium package grand floral arch and botanical crown icon" width="68" height="68">
+              <div>
+                <span class="package-badge package-badge--mocha">Grand Signature</span>
+                <h3>Premium</h3>
+              </div>
+            </div>
+            <div class="package-price-block">
+              <span class="package-price">PKR 900,000</span>
+              <span class="illustrative-label">Illustrative sample price &middot; Starting estimate</span>
+            </div>
+            <p>
+              Comprehensive multi-day production for full wedding weekends with bespoke architectural florals
+              and dedicated guest hospitality.
+            </p>
+            <ul class="package-features">
+              <li>Up to 600+ guests (illustrative capacity)</li>
+              <li>Full weekend direction across 3&ndash;4 ceremonies</li>
+              <li>Bespoke floral arch, lounge vignettes &amp; lighting</li>
+              <li>Two-team cinema, drone &amp; heirloom photo album</li>
+              <li>VIP family concierge, bridal lounge &amp; custom favors</li>
+            </ul>
+            <button
+              type="button"
+              class="card-select-btn"
+              data-package-select="Premium"
+              aria-pressed="false"
+            >
+              Select Premium
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="package-comparison" aria-labelledby="comparison-heading">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="comparison-heading">Side-by-Side Comparison</h2>
+          <p>Compare illustrative scope, guest benchmarks, and included services across all three sample packages.</p>
+        </div>
+
+        <div class="table-wrap" tabindex="0" aria-label="Scrollable package comparison table">
+          <table class="comparison-table">
+            <caption>Illustrative Wedding Package Matrix (Prices in PKR are sample planning estimates only)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Feature</th>
+                <th scope="col" data-col-tier="Essential">
+                  Essential
+                  <small>PKR 250,000 (Illustrative)</small>
+                </th>
+                <th scope="col" data-col-tier="Classic">
+                  Classic
+                  <small>PKR 500,000 (Illustrative)</small>
+                </th>
+                <th scope="col" data-col-tier="Premium">
+                  Premium
+                  <small>PKR 900,000 (Illustrative)</small>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Illustrative Price</th>
+                <td data-col-tier="Essential"><strong>PKR 250,000</strong> (Sample)</td>
+                <td data-col-tier="Classic"><strong>PKR 500,000</strong> (Sample)</td>
+                <td data-col-tier="Premium"><strong>PKR 900,000</strong> (Sample)</td>
+              </tr>
+              <tr>
+                <th scope="row">Guest Benchmark</th>
+                <td data-col-tier="Essential">Up to 120 guests</td>
+                <td data-col-tier="Classic">Up to 300 guests</td>
+                <td data-col-tier="Premium">Up to 600+ guests</td>
+              </tr>
+              <tr>
+                <th scope="row">Event Coverage</th>
+                <td data-col-tier="Essential">1 ceremony (e.g., Nikkah)</td>
+                <td data-col-tier="Classic">2 ceremonies (e.g., Mehndi + Walima)</td>
+                <td data-col-tier="Premium">Full weekend (3&ndash;4 ceremonies)</td>
+              </tr>
+              <tr>
+                <th scope="row">Floral &amp; Stage Styling</th>
+                <td data-col-tier="Essential">Signature backdrop &amp; couple seating</td>
+                <td data-col-tier="Classic">Stage florals, walkway &amp; table centerpieces</td>
+                <td data-col-tier="Premium">Bespoke floral arch, ceiling &amp; lounge decor</td>
+              </tr>
+              <tr>
+                <th scope="row">Photography &amp; Film</th>
+                <td data-col-tier="Essential">4-hour portrait &amp; ceremony coverage</td>
+                <td data-col-tier="Classic">Full-day photo + 4-min highlight film</td>
+                <td data-col-tier="Premium">Dual-crew photo, cinema film &amp; album</td>
+              </tr>
+              <tr>
+                <th scope="row">Hospitality &amp; Stationery</th>
+                <td data-col-tier="Essential">Digital invite &amp; day-of coordinator</td>
+                <td data-col-tier="Classic">Printed stationery &amp; guest check-in desk</td>
+                <td data-col-tier="Premium">VIP family concierge, bridal suite &amp; favors</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="package-selector" aria-labelledby="selector-heading">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="selector-heading">Customize &amp; Save Your Package Selection</h2>
+          <p>Select one illustrative package tier, pick any priority add-ons, and save to <code>localStorage.package</code>.</p>
+        </div>
+
+        <div class="planner-layout">
+          <form class="panel" id="package-form" novalidate aria-describedby="form-instructions">
+            <p id="form-instructions" class="fieldset-hint">
+              Fields marked with * require a selection before saving. Use Tab to move between controls and Space or Arrow keys to choose options.
+            </p>
+
+            <fieldset class="planner-fieldset" id="tier-fieldset" aria-describedby="tier-fieldset-hint">
+              <legend>Choose Sample Package Tier *</legend>
+              <p id="tier-fieldset-hint" class="fieldset-hint">
+                Select one illustrative package to store under <code>package</code>.
+              </p>
+
+              <div class="radio-grid">
+                <label class="choice-option" for="tier-essential">
+                  <input type="radio" id="tier-essential" name="packageTier" value="Essential">
+                  <span>
+                    <span class="choice-label-main">Essential</span>
+                    <span class="choice-label-sub">PKR 250,000 (Illustrative)</span>
+                  </span>
+                </label>
+
+                <label class="choice-option" for="tier-classic">
+                  <input type="radio" id="tier-classic" name="packageTier" value="Classic">
+                  <span>
+                    <span class="choice-label-main">Classic</span>
+                    <span class="choice-label-sub">PKR 500,000 (Illustrative)</span>
+                  </span>
+                </label>
+
+                <label class="choice-option" for="tier-premium">
+                  <input type="radio" id="tier-premium" name="packageTier" value="Premium">
+                  <span>
+                    <span class="choice-label-main">Premium</span>
+                    <span class="choice-label-sub">PKR 900,000 (Illustrative)</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="planner-fieldset" id="addons-fieldset" aria-describedby="addons-fieldset-hint">
+              <legend>Priority Inclusions &amp; Optional Add-ons</legend>
+              <p id="addons-fieldset-hint" class="fieldset-hint">
+                Checked items are stored in the <code>selected</code> array inside <code>localStorage.package</code>.
+              </p>
+
+              <div class="checkbox-grid">
+                <label class="choice-option" for="addon-stage">
+                  <input type="checkbox" id="addon-stage" name="packageAddon" value="Floral Stage Upgrade">
+                  <span>
+                    <span class="choice-label-main">Floral Stage Upgrade</span>
+                    <span class="choice-label-sub">Extra fresh rose &amp; sage arch framing</span>
+                  </span>
+                </label>
+
+                <label class="choice-option" for="addon-lounge">
+                  <input type="checkbox" id="addon-lounge" name="packageAddon" value="Bridal Lounge Hospitality">
+                  <span>
+                    <span class="choice-label-main">Bridal Lounge Hospitality</span>
+                    <span class="choice-label-sub">Dedicated tea &amp; refreshment suite</span>
+                  </span>
+                </label>
+
+                <label class="choice-option" for="addon-photo">
+                  <input type="checkbox" id="addon-photo" name="packageAddon" value="Extended Photography">
+                  <span>
+                    <span class="choice-label-main">Extended Photography</span>
+                    <span class="choice-label-sub">Additional couple &amp; family portrait hours</span>
+                  </span>
+                </label>
+
+                <label class="choice-option" for="addon-stationery">
+                  <input type="checkbox" id="addon-stationery" name="packageAddon" value="Custom Nikahnama & Stationery">
+                  <span>
+                    <span class="choice-label-main">Custom Nikahnama &amp; Stationery</span>
+                    <span class="choice-label-sub">Ivory-and-gold keepsake print set</span>
+                  </span>
+                </label>
+
+                <label class="choice-option" for="addon-favors">
+                  <input type="checkbox" id="addon-favors" name="packageAddon" value="Guest Welcome Favors">
+                  <span>
+                    <span class="choice-label-main">Guest Welcome Favors</span>
+                    <span class="choice-label-sub">Ribboned mithai or floral keepsake boxes</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="couple-contact">Couple / Booking Label</label>
+                <input
+                  type="text"
+                  id="couple-contact"
+                  name="coupleContact"
+                  placeholder="e.g., Amina &amp; Zaid (Illustrative)"
+                  autocomplete="off"
+                >
+              </div>
+
+              <div class="form-field">
+                <label for="event-coverage">Ceremony Coverage Scope</label>
+                <select id="event-coverage" name="eventCoverage">
+                  <option value="">Select coverage scope (optional)</option>
+                  <option value="Single Ceremony">Single Ceremony</option>
+                  <option value="Two Celebrations">Two Celebrations</option>
+                  <option value="Full Wedding Weekend">Full Wedding Weekend</option>
+                  <option value="Custom Multi-Day">Custom Multi-Day</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="guest-estimate">Estimated Guests</label>
+                <input
+                  type="number"
+                  id="guest-estimate"
+                  name="guestEstimate"
+                  min="1"
+                  max="50000"
+                  step="1"
+                  placeholder="e.g., 250"
+                  aria-describedby="guest-hint"
+                >
+                <span id="guest-hint" class="field-hint">Optional whole number (1&ndash;50,000).</span>
+              </div>
+
+              <div class="form-field">
+                <label for="budget-cap">Illustrative Budget Cap (PKR)</label>
+                <input
+                  type="number"
+                  id="budget-cap"
+                  name="budgetCapPkr"
+                  min="50000"
+                  max="50000000"
+                  step="1000"
+                  placeholder="e.g., 600000"
+                  aria-describedby="budget-hint"
+                >
+                <span id="budget-hint" class="field-hint">Optional whole number (50,000&ndash;50,000,000 PKR).</span>
+              </div>
+
+              <div class="form-field form-field-full">
+                <label for="package-notes">Decor &amp; Package Notes</label>
+                <textarea
+                  id="package-notes"
+                  name="packageNotes"
+                  rows="3"
+                  placeholder="e.g., Ivory and blush floral palette with sage greenery accents."
+                ></textarea>
+              </div>
+            </div>
+
+            <div id="form-error" class="feedback-banner feedback-error" role="alert" aria-live="assertive" hidden></div>
+            <div id="save-status" class="feedback-banner feedback-success" role="status" aria-live="polite" hidden></div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" id="save-package-btn">Save Package</button>
+              <button type="button" class="btn btn-secondary" id="load-example-btn">Load Illustrative Example</button>
+              <button type="button" class="btn btn-outline" id="clear-package-btn">Clear Selection</button>
+            </div>
+          </form>
+
+          <aside class="panel summary-panel" aria-labelledby="summary-heading">
+            <div>
+              <h3 id="summary-heading">Saved Package Summary</h3>
+              <p class="fieldset-hint">Reflects the current JSON stored under <code>localStorage.package</code>.</p>
+            </div>
+
+            <div class="summary-highlight">
+              <div class="summary-highlight-tier" id="summary-tier">No package saved yet</div>
+              <div class="summary-highlight-price" id="summary-price">Choose Essential, Classic, or Premium to begin</div>
+            </div>
+
+            <div>
+              <strong>Selected Priorities (<span id="summary-addon-count">0</span>):</strong>
+              <ul class="summary-tags" id="summary-tags" aria-live="polite">
+                <li><span class="fieldset-hint">No optional priorities checked.</span></li>
+              </ul>
+            </div>
+
+            <dl class="summary-details">
+              <div class="summary-row">
+                <dt>Couple / Label</dt>
+                <dd id="summary-couple">Not set</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Coverage Scope</dt>
+                <dd id="summary-coverage">Not set</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Estimated Guests</dt>
+                <dd id="summary-guests">Not set</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Budget Cap (PKR)</dt>
+                <dd id="summary-budget">Not set</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Linked Events</dt>
+                <dd id="summary-linked-events">None saved in Module 1</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Last Saved</dt>
+                <dd id="summary-updated">Not saved yet</dd>
+              </div>
+            </dl>
+
+            <details>
+              <summary>Inspect saved <code>package</code> JSON</summary>
+              <pre class="code-preview" id="json-preview">{}</pre>
+            </details>
+
+            <div class="handoff-box">
+              <h3>Continue Your Wedding Plan</h3>
+              <p>Once your illustrative package is saved, move forward to Abdul Rafay 3 or revisit your selected events.</p>
+              <div class="handoff-actions">
+                <a class="btn btn-sage" href="../Abdul%20Rafay%203/index.html" id="next-module-link">
+                  Go to Abdul Rafay 3 &rarr;
+                </a>
+                <a class="btn btn-outline" href="../Abdul%20Rafay%201/index.html">
+                  &larr; Back to Events
+                </a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Petal &amp; Promise &middot; Wedding Packages Module (Abdul Rafay 2) &middot; Illustrative prices &amp; sample data only.</p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="../Abdul%20Rafay%201/index.html">Abdul Rafay 1 (Events)</a>
+        <a href="index.html">Packages</a>
+        <a href="pages/package-inclusions.html">Inclusions Guide</a>
+        <a href="../Abdul%20Rafay%203/index.html">Abdul Rafay 3</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

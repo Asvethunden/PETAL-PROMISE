@@ -37,3 +37,19 @@ A website where people can go and plan their weddings.
 | Team Member | Roll Number | Module / Contribution |
 |---|---|---|
 | Jaweria Junejo | 26i-3206 | Cultural Weddings, Wedding Traditions & Cultural Preferences (`index.html`, `pages/*.html`, `css/style.css`, `js/script.js`, `README.md`) |
+
+| Abdul Rafay | 26i-3161 | Wedding Events, Packages, Event Customization | Event selection form, package selection form, customization form, saved choices, planning dashboard, expandable sections, mobile menu |
+
+## Feature Table
+
+| Feature | Category | Page | Member |
+|---------|----------|------|--------|
+| Event selection with at least one event required and guest count validation | Forms & Input | Wedding Events | Abdul Rafay |
+| Package selection (Essential, Classic, Premium) with add-ons, guest count and budget cap validation | Forms & Input | Packages | Abdul Rafay |
+| Customization form with event, guest count, decor style and date validation | Forms & Input | Event Customization | Abdul Rafay |
+| Choices saved in the browser and restored after reload | State & Memory | Wedding Events, Packages, Event Customization | Abdul Rafay |
+| Saved events and package carried across pages | State & Memory | Packages, Event Customization | Abdul Rafay |
+| Planning dashboard built by JavaScript from saved data | Data & Display | Event Customization (Dashboard) | Abdul Rafay |
+| Expandable sections | Interaction | Wedding Events, Packages, Event Customization | Abdul Rafay |
+| Mobile menu with expand and collapse | Responsive & Accessible | Wedding Events, Packages, Event Customization | Abdul Rafay |
+| Accessible forms with labels, error alerts and focus on errors | Responsive & Accessible | Wedding Events, Packages, Event Customization | Abdul Rafay |

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wedding Planning Dashboard | Petal &amp; Promise</title>
+  <meta name="description" content="Combined Petal &amp; Promise dashboard summarizing saved Events, Package, and Event Customization from localStorage.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="dashboard">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <img class="brand-crest" src="../images/floral-crest.svg" alt="Petal and Promise floral crest emblem" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-title">Petal &amp; Promise</span>
+          <span class="brand-subtitle">Planning Dashboard</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        Menu
+      </button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../../Abdul%20Rafay%201/index.html">&larr; Events (1)</a></li>
+          <li><a class="nav-link" href="../../Abdul%20Rafay%202/index.html">Packages (2)</a></li>
+          <li><a class="nav-link" href="../index.html">Customization</a></li>
+          <li><a class="nav-link" href="dashboard.html" aria-current="page">Dashboard</a></li>
+          <li><a class="nav-link nav-link-next" href="../../M.Hassan%201/index.html">Next: Abdul Rafay 4 &rarr;</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="dashboard-title">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Module 3 &middot; Unified Summary</span>
+          <h1 id="dashboard-title">Wedding Planning Dashboard</h1>
+          <p class="hero-lead">
+            A read-only overview aggregating your saved <strong>Events</strong>, <strong>Package</strong>, and
+            <strong>Event Customization</strong> selections from shared browser <code>localStorage</code> on this origin.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="../index.html#customization-form-section">Edit Customization</a>
+            <a class="btn btn-sage" href="../../M.Hassan%201/index.html">Continue to Abdul Rafay 4 &rarr;</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Overall completion status">
+          <img class="hero-crest" src="../images/floral-crest.svg" alt="Petal and Promise botanical emblem" width="92" height="92">
+          <p class="hero-note" id="dashboard-overall-status" aria-live="polite">
+            Reading saved wedding planner data from <code>localStorage</code>&hellip;
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="modules-overview-heading">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="modules-overview-heading">Saved Module Snapshots</h2>
+          <p>Illustrative data persisted across sibling modules on the same HTTP origin.</p>
+          <img class="floral-divider" src="../images/floral-divider.svg" alt="" aria-hidden="true" width="360" height="36">
+        </div>
+
+        <div class="dashboard-grid">
+          <article class="dash-card" id="dash-events-card">
+            <span class="dash-status" id="dash-events-status">Pending</span>
+            <h3>1. Wedding Events</h3>
+            <dl class="summary-details">
+              <div class="summary-row">
+                <dt>Selected</dt>
+                <dd id="dash-events-list">None saved</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Couple</dt>
+                <dd id="dash-events-couple">Not set</dd>
+              </div>
+              <div class="summary-row">
+                <dt>City</dt>
+                <dd id="dash-events-city">Not set</dd>
+              </div>
+            </dl>
+            <a class="btn btn-outline" href="../../Abdul%20Rafay%201/index.html">Edit Events (Module 1)</a>
+          </article>
+
+          <article class="dash-card" id="dash-package-card">
+            <span class="dash-status" id="dash-package-status">Pending</span>
+            <h3>2. Wedding Package</h3>
+            <dl class="summary-details">
+              <div class="summary-row">
+                <dt>Tier</dt>
+                <dd id="dash-package-tier">Not selected</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Illustrative Price</dt>
+                <dd id="dash-package-price">Not set</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Priorities</dt>
+                <dd id="dash-package-addons">None</dd>
+              </div>
+            </dl>
+            <a class="btn btn-outline" href="../../Abdul%20Rafay%202/index.html">Edit Package (Module 2)</a>
+          </article>
+
+          <article class="dash-card" id="dash-custom-card">
+            <span class="dash-status" id="dash-custom-status">Pending</span>
+            <h3>3. Event Customization</h3>
+            <dl class="summary-details">
+              <div class="summary-row">
+                <dt>Event</dt>
+                <dd id="dash-custom-event">Not set</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Guests</dt>
+                <dd id="dash-custom-guests">Not set</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Decor Style</dt>
+                <dd id="dash-custom-decor">Not set</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Event Date</dt>
+                <dd id="dash-custom-date">Not set</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Accents</dt>
+                <dd id="dash-custom-accents">None</dd>
+              </div>
+            </dl>
+            <a class="btn btn-primary" href="../index.html#customization-form-section">Edit Customization</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Petal &amp; Promise &middot; Planning Dashboard (Abdul Rafay 3) &middot; Illustrative data only.</p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="../../Abdul%20Rafay%201/index.html">Abdul Rafay 1 (Events)</a>
+        <a href="../../Abdul%20Rafay%202/index.html">Abdul Rafay 2 (Packages)</a>
+        <a href="../index.html">Customization</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="../../M.Hassan%201/index.html">Abdul Rafay 4</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../js/app.js"></script>
+</body>
+</html>
